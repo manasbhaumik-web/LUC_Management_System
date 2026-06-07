@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | Academic Calendar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .hover-lincoln-red:hover {
+            background-color: #A31F24;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+                    <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                        ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Student
+                            Management System</span></span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div
+                    class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search events, dates..."
+                        class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="bell" class="w-5 h-5"></i>
+                        <span
+                            class="absolute top-2 right-2 w-2 h-2 bg-yellow-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">Dr. Sarah Jenkins</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">Super Admin</p>
+                        </div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">
+                            SJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+            <nav class="flex items-center gap-1 h-full">
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight transition-all">
+                        <i data-lucide="calendar-days" class="w-4 h-4"></i> Institutional Calendar
+                    </button>
+                </div>
+            </nav>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+                <button
+                    class="bg-lincoln-red text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 shadow-lg shadow-red-100 hover:bg-[#A31F24] transition-all shrink-0">
+                    <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i> Add Event
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800 tracking-tight">Academic Calendar 2026</h2>
+                    <p class="text-gray-500 text-sm italic">Master schedule for intakes, examinations, and holidays</p>
+                </div>
+                <div class="flex bg-white rounded-xl p-1 border border-gray-200 shadow-sm">
+                    <button class="px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-white">Full Year</button>
+                    <button class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-500 hover:bg-slate-50">Semester
+                        1</button>
+                    <button class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-500 hover:bg-slate-50">Semester
+                        2</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Upcoming Milestone Cards -->
+                <div class="space-y-6 md:col-span-1">
+                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-[0.2em]">Upcoming Deadlines</h3>
+
+                    <div
+                        class="bg-white p-5 rounded-2xl border shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                        <p class="text-[10px] font-bold text-red-500 uppercase mb-1">In 3 Days</p>
+                        <h4 class="text-sm font-bold text-slate-800">Spring Semester Registration</h4>
+                        <p class="text-xs text-gray-500 mt-2">Final call for all returning students to confirm modules.
+                        </p>
+                        <div class="mt-4 flex items-center gap-2 text-[10px] text-slate-400 font-bold uppercase">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i> Jan 12, 2026
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 rounded-2xl border shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                        <p class="text-[10px] font-bold text-amber-500 uppercase mb-1">Next Week</p>
+                        <h4 class="text-sm font-bold text-slate-800">Financial Aid Applications</h4>
+                        <p class="text-xs text-gray-500 mt-2">Deadline for external PETRONAS and Shell sponsorships.</p>
+                        <div class="mt-4 flex items-center gap-2 text-[10px] text-slate-400 font-bold uppercase">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i> Jan 18, 2026
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white p-5 rounded-2xl border shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                        <p class="text-[10px] font-bold text-blue-500 uppercase mb-1">February</p>
+                        <h4 class="text-sm font-bold text-slate-800">Mid-Semester Assessment</h4>
+                        <p class="text-xs text-gray-500 mt-2">Coursework submissions for all undergraduate programs.</p>
+                        <div class="mt-4 flex items-center gap-2 text-[10px] text-slate-400 font-bold uppercase">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i> Feb 05, 2026
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Schedule View -->
+                <div class="md:col-span-2 space-y-6">
+                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-[0.2em]">Semester 1 Timeline</h3>
+
+                    <div
+                        class="bg-white rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left">
+                                <thead
+                                    class="bg-gray-50/50 text-[10px] text-gray-400 uppercase font-bold tracking-widest border-b border-gray-100">
+                                    <tr>
+                                        <th class="px-8 py-5">Activity</th>
+                                        <th class="px-8 py-5">Start Date</th>
+                                        <th class="px-8 py-5">End Date</th>
+                                        <th class="px-8 py-5 text-right">Label</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-50 text-sm">
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="px-8 py-4 font-bold text-slate-800">Orientation Week</td>
+                                        <td class="px-8 py-4 text-slate-600">Jan 02, 2026</td>
+                                        <td class="px-8 py-4 text-slate-600">Jan 08, 2026</td>
+                                        <td class="px-8 py-4 text-right">
+                                            <span
+                                                class="px-2 py-0.5 bg-blue-50 text-blue-600 text-[9px] font-bold rounded border border-blue-100 uppercase">Admission</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="px-8 py-4 font-bold text-slate-800">Commencement of Lectures</td>
+                                        <td class="px-8 py-4 text-slate-600">Jan 10, 2026</td>
+                                        <td class="px-8 py-4 text-slate-600">-</td>
+                                        <td class="px-8 py-4 text-right">
+                                            <span
+                                                class="px-2 py-0.5 bg-emerald-50 text-emerald-600 text-[9px] font-bold rounded border border-emerald-100 uppercase">Teaching</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="px-8 py-4 font-bold text-slate-800">Chinese New Year Holiday</td>
+                                        <td class="px-8 py-4 text-slate-600">Jan 28, 2026</td>
+                                        <td class="px-8 py-4 text-slate-600">Jan 30, 2026</td>
+                                        <td class="px-8 py-4 text-right">
+                                            <span
+                                                class="px-2 py-0.5 bg-red-50 text-red-600 text-[9px] font-bold rounded border border-red-100 uppercase">Public
+                                                Holiday</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="px-8 py-4 font-bold text-slate-800">Mid-Semester Break</td>
+                                        <td class="px-8 py-4 text-slate-600">Mar 15, 2026</td>
+                                        <td class="px-8 py-4 text-slate-600">Mar 22, 2026</td>
+                                        <td class="px-8 py-4 text-right">
+                                            <span
+                                                class="px-2 py-0.5 bg-slate-50 text-slate-600 text-[9px] font-bold rounded border border-slate-100 uppercase">Break</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition">
+                                        <td class="px-8 py-4 font-bold text-slate-800">Final Examination Period</td>
+                                        <td class="px-8 py-4 text-slate-600">May 10, 2026</td>
+                                        <td class="px-8 py-4 text-slate-600">May 30, 2026</td>
+                                        <td class="px-8 py-4 text-right">
+                                            <span
+                                                class="px-2 py-0.5 bg-amber-50 text-amber-600 text-[9px] font-bold rounded border border-amber-100 uppercase">Assessment</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Marketing Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .hover-lincoln-red:hover {
+            background-color: #A31F24;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-lincoln-red text-white h-20 flex-shrink-0 flex items-center justify-between px-8 z-50">
+        <div class="flex items-center gap-4">
+            <div class="h-14">
+                <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+            </div>
+            <div class="hidden lg:block border-l border-white/60 pl-4 leading-tight">
+                <span class="text-xl font-bold text-white tracking-tight uppercase">LUC
+                    ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Marketing &
+                        Brand Growth</span></span>
+            </div>
+        </div>
+        <div class="flex items-center gap-6">
+            <div
+                class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                <input type="text" placeholder="Search campaigns, leads, or media assets..."
+                    class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+            </div>
+
+            <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                <div class="flex items-center gap-3 cursor-pointer group">
+                    <div class="text-right hidden sm:block">
+                        <p class="text-xs font-bold">Marketing Dept.</p>
+                        <p class="text-[9px] opacity-70 uppercase tracking-widest mt-1">Brand Director</p>
+                    </div>
+                    <div
+                        class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center text-white text-xs font-bold border border-white/30">
+                        MKT</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav
+        class="bg-white border-b border-gray-200 h-12 flex-shrink-0 flex items-center justify-between px-8 shadow-sm relative">
+        <div class="flex items-center gap-1 h-full">
+
+            <div class="flex items-center gap-1 h-full">
+
+                <div class="relative group h-full">
+
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-4 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight">
+                        <i data-lucide="brain-circuit" class="w-4 h-4"></i> Strategy
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+                        <div class="flex">
+                            <aside class="w-44 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                                <div
+                                    class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                                    <i data-lucide="trending-up" class="w-5 h-5 text-red-600"></i>
+                                </div>
+                                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">
+                                    Strategic Growth</h4>
+                                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Define market positioning and
+                                    manage fiscal allocations.</p>
+                            </aside>
+                            <div class="flex-1 p-6">
+                                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                                            <i data-lucide="search"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-red-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Market Research
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Consumer insights
+                                                & SWOT.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                                            <i data-lucide="palette"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-red-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Brand Guidelines
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Visual identity &
+                                                logos.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                                            <i data-lucide="wallet"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-red-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Marketing Budget
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Departmental
+                                                spend.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                                            <i data-lucide="user-check"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-red-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Target Personas
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Journey maps &
+                                                segments.</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[11px] font-bold uppercase tracking-tight">
+                        <i data-lucide="megaphone" class="w-4 h-4"></i> Operations
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+                        <div class="flex">
+                            <aside class="w-44 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                                <div
+                                    class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                                    <i data-lucide="layers" class="w-5 h-5 text-emerald-600"></i>
+                                </div>
+                                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">
+                                    Execution Hub</h4>
+                                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Oversee active promotions
+                                    across all channels.</p>
+                            </aside>
+                            <div class="flex-1 p-6">
+                                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                                            <i data-lucide="play-circle"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Active Campaigns
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Current intake &
+                                                events.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                                            <i data-lucide="share-2"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Social Media</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">FB, IG, & TikTok
+                                                manager.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                                            <i data-lucide="mail-warning"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Email & SMS</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Automated
+                                                workflows.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                                            <i data-lucide="mouse-pointer-click"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">SEO & PPC</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Google & Bing Ads.
+                                            </p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[11px] font-bold uppercase tracking-tight">
+                        <i data-lucide="image" class="w-4 h-4"></i> Assets
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+                        <div class="flex">
+                            <aside class="w-44 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                                <div
+                                    class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                                    <i data-lucide="library" class="w-5 h-5 text-orange-600"></i>
+                                </div>
+                                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">
+                                    Media Library</h4>
+                                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Verified assets and approved
+                                    templates.</p>
+                            </aside>
+                            <div class="flex-1 p-6">
+                                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-orange-200 group-hover/item:bg-orange-50 transition-colors">
+                                            <i data-lucide="camera"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-orange-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Creative Assets
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Photos & Video
+                                                footage.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-orange-200 group-hover/item:bg-orange-50 transition-colors">
+                                            <i data-lucide="book-open"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-orange-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Marketing
+                                                Collateral</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">PDF Prospectus &
+                                                Flyers.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-orange-200 group-hover/item:bg-orange-50 transition-colors">
+                                            <i data-lucide="globe"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-orange-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Website Content
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Landing page &
+                                                CMS.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-orange-200 group-hover/item:bg-orange-50 transition-colors">
+                                            <i data-lucide="layout-template"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-orange-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Template Gallery
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Approved
+                                                social/email ads.</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[11px] font-bold uppercase tracking-tight">
+                        <i data-lucide="line-chart" class="w-4 h-4"></i> Analytics
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+                        <div class="flex">
+                            <aside class="w-44 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                                <div
+                                    class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                                    <i data-lucide="bar-chart-big" class="w-5 h-5 text-blue-600"></i>
+                                </div>
+                                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">
+                                    Intelligence Center</h4>
+                                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Real-time visualization of
+                                    marketing ROI.</p>
+                            </aside>
+                            <div class="flex-1 p-6">
+                                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                                            <i data-lucide="target"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Conversion
+                                                Tracking</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Lead-to-enrollment
+                                                ratios.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                                            <i data-lucide="pie-chart"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Web Analytics</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Traffic sources &
+                                                behavior.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                                            <i data-lucide="map-pin"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Regional
+                                                Performance</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Success by
+                                                country/state.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                                            <i data-lucide="calculator"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">ROI Calculator
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">CPA & LTV metrics.
+                                            </p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[11px] font-bold uppercase tracking-tight">
+                        <i data-lucide="users-round" class="w-4 h-4"></i> Pipeline
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+                        <div class="flex">
+                            <aside class="w-44 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                                <div
+                                    class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                                    <i data-lucide="filter" class="w-5 h-5 text-indigo-600"></i>
+                                </div>
+                                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">
+                                    Pipeline Control</h4>
+                                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Manage inquiries and monitor
+                                    agent status.</p>
+                            </aside>
+                            <div class="flex-1 p-6">
+                                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                                            <i data-lucide="database"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Inquiry
+                                                Management</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Centralized lead
+                                                database.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                                            <i data-lucide="star"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Lead Scoring</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">AI quality
+                                                assessment.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                                            <i data-lucide="calendar-days"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Event Management
+                                            </p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Open days &
+                                                webinars.</p>
+                                        </div>
+                                    </a>
+                                    <a href="#"
+                                        class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                                        <div
+                                            class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                                            <i data-lucide="user-cog"
+                                                class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                                        </div>
+                                        <div class="flex-1">
+                                            <p class="font-bold text-slate-800 text-sm tracking-tight">Agent Portal</p>
+                                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">External agency
+                                                tracking.</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[13px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+            </div>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800">Marketing & Acquisition Dashboard</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest mt-1">Campaign ROI & Lead Pipeline /
+                        January 2026</p>
+                </div>
+                <div class="flex gap-3">
+                    <button
+                        class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-xs font-bold text-slate-600 flex items-center gap-2 hover:bg-gray-50 transition">
+                        <i data-lucide="download" class="w-4 h-4"></i> Export Lead Report
+                    </button>
+                    <button
+                        class="bg-lincoln-red text-white px-5 py-2 rounded-xl text-xs font-bold shadow-lg shadow-red-100 hover:bg-red-700 transition">
+                        <i data-lucide="plus" class="w-3 h-3 inline mr-1"></i> New Campaign
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm border-l-4 border-l-red-500">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Active Leads</p>
+                    <h3 class="text-3xl font-bold text-slate-800">1,204</h3>
+                    <p class="text-[10px] text-gray-400 mt-2 uppercase">Hot: 450 | Warm: 754</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm border-l-4 border-l-emerald-500">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Avg. CAC</p>
+                    <h3 class="text-3xl font-bold text-slate-800">RM 42.10</h3>
+                    <p class="text-[10px] text-emerald-500 font-bold mt-2 uppercase flex items-center gap-1">
+                        <i data-lucide="trending-down" class="w-3 h-3"></i> 12% Cost Reduction
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Total Impressions</p>
+                    <h3 class="text-3xl font-bold text-slate-800">2.4M</h3>
+                    <p class="text-[10px] text-amber-600 font-bold mt-2 uppercase tracking-tighter">Peak Social
+                        Engagement</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Ad Budget Spent</p>
+                    <h3 class="text-3xl font-bold text-slate-800">72%</h3>
+                    <div class="w-full bg-gray-100 h-1.5 rounded-full mt-3">
+                        <div class="bg-red-600 h-1.5 rounded-full" style="width: 72%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+                <div class="px-8 py-5 border-b border-gray-100 bg-gray-50/50 flex justify-between items-center">
+                    <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider">Top Performing Campaigns</h3>
+                    <span
+                        class="text-[10px] bg-emerald-50 text-emerald-600 px-3 py-1 rounded-full font-bold uppercase border border-emerald-100">Live
+                        Status</span>
+                </div>
+                <table class="w-full text-left">
+                    <thead
+                        class="bg-white text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                        <tr>
+                            <th class="px-8 py-5">Campaign Name</th>
+                            <th class="px-8 py-5">Target Audience</th>
+                            <th class="px-8 py-5">ROI / Performance</th>
+                            <th class="px-8 py-5">Daily Budget</th>
+                            <th class="px-8 py-5 text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-50 text-sm">
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-8 py-4 flex items-center gap-3">
+                                <div
+                                    class="w-9 h-9 rounded-lg bg-blue-100 flex items-center justify-center font-bold text-blue-600 text-xs">
+                                    <i data-lucide="facebook" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-800 uppercase text-xs">Foundation Intake 2026</p>
+                                    <p class="text-[10px] text-gray-400">Social Media Bundle</p>
+                                </div>
+                            </td>
+                            <td class="px-8 py-4 text-slate-700 font-medium">Local School Leavers</td>
+                            <td class="px-8 py-4">
+                                <span
+                                    class="px-2 py-1 bg-emerald-100 text-emerald-600 text-[10px] font-bold rounded uppercase">High
+                                    (4.2x)</span>
+                            </td>
+                            <td class="px-8 py-4 text-slate-500">RM 500.00 / day</td>
+                            <td class="px-8 py-4 text-right">
+                                <button class="text-slate-400 hover:text-lincoln-red transition"><i
+                                        data-lucide="bar-chart" class="w-4 h-4"></i></button>
+                            </td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-8 py-4 flex items-center gap-3">
+                                <div
+                                    class="w-9 h-9 rounded-lg bg-orange-100 flex items-center justify-center font-bold text-orange-600 text-xs">
+                                    <i data-lucide="mail" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-800 uppercase text-xs">MBA Alumni Re-engagement</p>
+                                    <p class="text-[10px] text-gray-400">Direct EDM Campaign</p>
+                                </div>
+                            </td>
+                            <td class="px-8 py-4 text-slate-700 font-medium">LUC Graduates</td>
+                            <td class="px-8 py-4">
+                                <span
+                                    class="px-2 py-1 bg-amber-100 text-amber-600 text-[10px] font-bold rounded uppercase">Medium</span>
+                            </td>
+                            <td class="px-8 py-4 text-slate-500">RM 120.00 / day</td>
+                            <td class="px-8 py-4 text-right">
+                                <button class="text-slate-400 hover:text-lincoln-red transition"><i
+                                        data-lucide="bar-chart" class="w-4 h-4"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

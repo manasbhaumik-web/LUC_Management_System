@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | LMS Administration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .hover-lincoln-red:hover {
+            background-color: #A31F24;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+                    <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                        ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">LMS
+                            Administration</span></span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/20 w-80">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search courses, SCORM packages, or users..."
+                        class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="server" class="w-5 h-5"></i>
+                        <span
+                            class="absolute top-2 right-2 w-2 h-2 bg-emerald-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">System Admin</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">LMS Operations</p>
+                        </div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">
+                            ADM</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+            <nav class="flex items-center gap-1 h-full bg-white border-b border-gray-200">
+
+
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="activity" class="w-4 h-4"></i> Overview
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item">
+                            <div
+                                class="p-2 bg-blue-50 text-blue-600 rounded-lg group-hover/item:bg-blue-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">System Health</p>
+                                <p class="text-[11px] text-gray-400">Server Status & Latency</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item">
+                            <div
+                                class="p-2 bg-indigo-50 text-indigo-600 rounded-lg group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="line-chart" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Usage Analytics</p>
+                                <p class="text-[11px] text-gray-400">Adoption & Login Rates</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight transition-all">
+                        <i data-lucide="book-open" class="w-4 h-4"></i> Course Content
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-[520px] bg-white border border-gray-200 shadow-2xl rounded-b-2xl p-6 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] grid grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <p
+                                class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2 border-b border-gray-50 pb-1">
+                                Asset Management</p>
+                            <a href="#"
+                                class="flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-all group/item border border-transparent hover:border-slate-100">
+                                <div
+                                    class="p-2 bg-purple-50 text-purple-600 rounded-lg group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
+                                    <i data-lucide="package" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-800">SCORM Library</p>
+                                    <p class="text-[10px] text-gray-400 leading-tight">Interactive Learning Objects</p>
+                                </div>
+                            </a>
+                            <a href="#"
+                                class="flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-all group/item border border-transparent hover:border-slate-100">
+                                <div
+                                    class="p-2 bg-slate-50 text-slate-600 rounded-lg group-hover/item:bg-slate-800 group-hover/item:text-white transition-colors">
+                                    <i data-lucide="film" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-800">Media Vault</p>
+                                    <p class="text-[10px] text-gray-400 leading-tight">Videos, PDFs & Assets</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="space-y-1">
+                            <p
+                                class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2 border-b border-gray-50 pb-1">
+                                Operations</p>
+                            <a href="#"
+                                class="flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-all group/item border border-transparent hover:border-slate-100">
+                                <div
+                                    class="p-2 bg-emerald-50 text-emerald-600 rounded-lg group-hover/item:bg-emerald-600 group-hover/item:text-white transition-colors">
+                                    <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-800">Bulk Upload</p>
+                                    <p class="text-[10px] text-gray-400 leading-tight">Mass Content Import</p>
+                                </div>
+                            </a>
+                            <a href="#"
+                                class="flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-all group/item border border-transparent hover:border-slate-100">
+                                <div
+                                    class="p-2 bg-amber-50 text-amber-600 rounded-lg group-hover/item:bg-amber-600 group-hover/item:text-white transition-colors">
+                                    <i data-lucide="git-branch" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-800">Version Control</p>
+                                    <p class="text-[10px] text-gray-400 leading-tight">Syllabus Alignment Logs</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="users" class="w-4 h-4"></i> Engagement
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <a href="#"
+                            class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item border border-transparent hover:border-slate-100 rounded-xl transition-all">
+                            <div
+                                class="p-2 bg-teal-50 text-teal-600 rounded-lg group-hover/item:bg-teal-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Completion Tracking</p>
+                                <p class="text-[11px] text-gray-400">Student Progress Audits</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item border border-transparent hover:border-slate-100 rounded-xl transition-all">
+                            <div
+                                class="p-2 bg-orange-50 text-orange-600 rounded-lg group-hover/item:bg-orange-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="message-square" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Communication</p>
+                                <p class="text-[11px] text-gray-400">Forums & Feedback Loops</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition-all text-[13px] font-bold uppercase tracking-tight">
+                        <i data-lucide="settings-2" class="w-4 h-4"></i> LMS Config
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute right-0 md:left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <a href="#"
+                            class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item border border-transparent hover:border-slate-100 rounded-xl transition-all">
+                            <div
+                                class="p-2 bg-slate-100 text-slate-600 rounded-lg group-hover/item:bg-slate-800 group-hover/item:text-white transition-colors">
+                                <i data-lucide="server" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Infrastructure Control</p>
+                                <p class="text-[11px] text-gray-400">Resource & Pipeline Logic</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 group/item border border-transparent hover:border-slate-100 rounded-xl transition-all">
+                            <div
+                                class="p-2 bg-red-50 text-red-600 rounded-lg group-hover/item:bg-red-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="key" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Permission Matrix</p>
+                                <p class="text-[11px] text-gray-400">User Access Hierarchies</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[13px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+                <button
+                    class="bg-lincoln-red text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 shadow-lg shadow-red-100 hover:bg-[#A31F24] transition-all shrink-0">
+                    <i data-lucide="upload-cloud" class="w-3.5 h-3.5"></i> Bulk Upload SCORM
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800 tracking-tight">LMS Performance & Content Control</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest">Digital Learning / IT Infrastructure</p>
+                </div>
+                <div class="flex bg-white border border-gray-200 rounded-xl p-1 shadow-sm">
+                    <div class="flex items-center gap-2 px-3 py-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span class="text-[10px] font-bold text-slate-600 uppercase">Server: Normal (Latency
+                            42ms)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Active Learners</p>
+                    <h3 class="text-2xl font-bold text-slate-800">3,120</h3>
+                    <p class="text-emerald-500 text-xs mt-2 font-bold flex items-center gap-1">
+                        <i data-lucide="users" class="w-3 h-3"></i> 452 Currently Online
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Total Courseware</p>
+                    <h3 class="text-2xl font-bold text-slate-800">1,240 GB</h3>
+                    <p class="text-gray-400 text-xs mt-2">Storage Used: 62%</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Quiz Completion</p>
+                    <h3 class="text-2xl font-bold text-blue-600">88.4%</h3>
+                    <p class="text-gray-400 text-xs mt-2">Across 4 Faculties</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Helpdesk Tickets</p>
+                    <h3 class="text-2xl font-bold text-orange-600">14 Open</h3>
+                    <p class="text-gray-400 text-xs mt-2">Avg. Response: 1.2 hrs</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <div class="lg:col-span-2 bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                    <div class="p-6 px-8 border-b border-gray-50 flex justify-between items-center">
+                        <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest">Recent Content Uploads
+                        </h3>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead
+                                class="bg-gray-50/50 text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                                <tr>
+                                    <th class="px-8 py-4">Course Name</th>
+                                    <th class="px-8 py-4">Lecturer</th>
+                                    <th class="px-8 py-4">Format</th>
+                                    <th class="px-8 py-4">Size</th>
+                                    <th class="px-8 py-4">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-50 text-sm">
+                                <tr class="hover:bg-gray-50/30 transition">
+                                    <td class="px-8 py-4">
+                                        <p class="font-bold text-slate-800">Advanced Bioethics</p>
+                                        <p class="text-[10px] text-gray-400">MED-402-LMS</p>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-600">Dr. Aminah</td>
+                                    <td class="px-8 py-4">
+                                        <span
+                                            class="px-2 py-1 bg-blue-50 text-blue-600 text-[10px] font-bold rounded">SCORM
+                                            1.2</span>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-500">45 MB</td>
+                                    <td class="px-8 py-4">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block mr-2"></span>
+                                        Published
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/30 transition">
+                                    <td class="px-8 py-4">
+                                        <p class="font-bold text-slate-800">Financial Accounting</p>
+                                        <p class="text-[10px] text-gray-400">BUS-101-LMS</p>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-600">Prof. Lim</td>
+                                    <td class="px-8 py-4">
+                                        <span
+                                            class="px-2 py-1 bg-slate-50 text-slate-600 text-[10px] font-bold rounded">MP4
+                                            / PDF</span>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-500">1.2 GB</td>
+                                    <td class="px-8 py-4">
+                                        <span class="w-2 h-2 rounded-full bg-orange-400 inline-block mr-2"></span>
+                                        Processing
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest mb-6">User Activity (24h)</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-end gap-1 h-32 w-full justify-between">
+                            <div class="w-4 bg-slate-100 rounded-t h-[30%]"></div>
+                            <div class="w-4 bg-slate-100 rounded-t h-[45%]"></div>
+                            <div class="w-4 bg-lincoln-red rounded-t h-[85%]"></div>
+                            <div class="w-4 bg-lincoln-red rounded-t h-[100%]"></div>
+                            <div class="w-4 bg-lincoln-red rounded-t h-[70%]"></div>
+                            <div class="w-4 bg-slate-100 rounded-t h-[40%]"></div>
+                            <div class="w-4 bg-slate-100 rounded-t h-[20%]"></div>
+                        </div>
+                        <div
+                            class="flex justify-between text-[10px] font-bold text-gray-400 uppercase tracking-tighter">
+                            <span>00:00</span>
+                            <span>08:00</span>
+                            <span>12:00</span>
+                            <span>18:00</span>
+                            <span>23:59</span>
+                        </div>
+                        <div class="pt-6 border-t border-gray-50 space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-500">Mobile App Users</span>
+                                <span class="text-xs font-bold text-slate-800">62%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-500">Desktop Users</span>
+                                <span class="text-xs font-bold text-slate-800">38%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

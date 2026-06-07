@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Finance & Budgetary Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-lincoln-red h-20 flex-shrink-0 flex items-center justify-between px-8 z-50 text-white">
+        <div class="flex items-center gap-4">
+            <div class="h-14">
+                <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+            </div>
+            <div class="hidden lg:block border-l border-white/40 pl-4">
+                <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                    ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Institutional
+                        Finance & Audit</span></span>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                <div class="flex items-center gap-3 cursor-pointer group">
+                    <div class="text-right hidden sm:block">
+                        <p class="text-xs font-bold uppercase tracking-tight text-white group-hover:underline">Dato' Sri
+                            Finance</p>
+                        <p class="text-[9px] text-white/70 uppercase tracking-widest mt-1">Chief Financial Officer</p>
+                    </div>
+                    <div
+                        class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center font-bold text-xs text-white border border-white/30">
+                        DS
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav
+        class="bg-white border-b border-slate-200 h-14 flex-shrink-0 flex items-center px-8 shadow-sm relative z-[100]">
+        <div class="flex items-center gap-2 h-full w-full">
+            <div class="flex items-center gap-2 h-full">
+                <a href="#"
+                    class="flex items-center gap-2 px-4 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight">
+                    <i data-lucide="line-chart" class="w-4 h-4"></i> Fiscal Overview
+                </a>
+                <a href="#"
+                    class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition text-[12px] font-bold uppercase tracking-tight">
+                    <i data-lucide="wallet" class="w-4 h-4"></i> Budget Control
+                </a>
+                <a href="#"
+                    class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition text-[12px] font-bold uppercase tracking-tight">
+                    <i data-lucide="receipt" class="w-4 h-4"></i> Tax & Audit
+                </a>
+                <a href="#"
+                    class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition text-[12px] font-bold uppercase tracking-tight">
+                    <i data-lucide="award" class="w-4 h-4"></i> Grant Tracking
+                </a>
+            </div>
+
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+                <button
+                    class="bg-slate-800 text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 hover:bg-slate-900 transition shrink-0">
+                    <i data-lucide="download" class="w-4 h-4"></i> EXPORT FISCAL DATA
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800 tracking-tight">Institutional Financial Intelligence
+                    </h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest">Lincoln University / Fiscal Year 2026</p>
+                </div>
+                <div class="flex gap-2">
+                    <div
+                        class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-xs font-bold text-slate-600 shadow-sm flex items-center gap-2">
+                        <i data-lucide="calendar" class="w-4 h-4"></i> Q1: Jan - Mar 2026
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Total Revenue -->
+                <div
+                    class="bg-white p-6 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden relative group">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-emerald-50 rounded-full -mr-12 -mt-12 transition-transform group-hover:scale-110">
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 relative z-10">Total
+                        Revenue (YTD)</p>
+                    <h3 class="text-2xl font-bold text-slate-800 relative z-10">RM 18.52M</h3>
+                    <p class="text-[11px] text-emerald-600 font-bold mt-2 relative z-10">↑ 12% vs last year</p>
+                </div>
+
+                <!-- Operating Cost -->
+                <div
+                    class="bg-white p-6 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden relative group">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-red-50 rounded-full -mr-12 -mt-12 transition-transform group-hover:scale-110">
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 relative z-10">
+                        Operating Cost</p>
+                    <h3 class="text-2xl font-bold text-slate-800 relative z-10">RM 11.20M</h3>
+                    <p class="text-[11px] text-amber-600 font-bold mt-2 relative z-10">60% of Revenue</p>
+                </div>
+
+                <!-- Budget Variance -->
+                <div
+                    class="bg-white p-6 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden relative group">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-full -mr-12 -mt-12 transition-transform group-hover:scale-110">
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 relative z-10">Budget
+                        Remaining</p>
+                    <h3 class="text-2xl font-bold text-slate-800 relative z-10">RM 4.25M</h3>
+                    <div class="w-full bg-slate-100 h-1.5 rounded-full mt-3 overflow-hidden relative z-10">
+                        <div class="bg-blue-500 h-full w-[38%]"></div>
+                    </div>
+                </div>
+
+                <!-- Net Surplus -->
+                <div
+                    class="bg-white p-6 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden relative group">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-indigo-50 rounded-full -mr-12 -mt-12 transition-transform group-hover:scale-110">
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 relative z-10">Net
+                        Surplus</p>
+                    <h3 class="text-2xl font-bold text-indigo-600 relative z-10">RM 7.32M</h3>
+                    <p class="text-[11px] text-indigo-400 font-bold mt-2 relative z-10">Target: RM 6.5M</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Faculty Budget Breakdown -->
+                <div
+                    class="bg-white rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                    <div class="p-6 px-8 border-b border-gray-50 flex justify-between items-center bg-slate-50/50">
+                        <h3 class="text-xs font-bold text-slate-800 uppercase tracking-widest">Faculty Budget
+                            Utilization</h3>
+                        <button class="text-[10px] font-bold text-blue-600 hover:underline uppercase">View All
+                            Faculties</button>
+                    </div>
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Faculty of Medicine</span>
+                                <span>RM 4.2M / RM 5.0M (84%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                <div class="bg-lincoln-red h-full w-[84%]"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Faculty of Business & IT</span>
+                                <span>RM 2.8M / RM 4.5M (62%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                <div class="bg-blue-600 h-full w-[62%]"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Faculty of Nursing</span>
+                                <span>RM 1.5M / RM 2.2M (68%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                <div class="bg-emerald-500 h-full w-[68%]"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Administrative Operations</span>
+                                <span>RM 2.7M / RM 3.0M (90%)</span>
+                            </div>
+                            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                <div class="bg-amber-500 h-full w-[90%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grant Aging & Tracking -->
+                <div
+                    class="bg-white rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                    <div class="p-6 px-8 border-b border-gray-50 flex justify-between items-center bg-slate-50/50">
+                        <h3 class="text-xs font-bold text-slate-800 uppercase tracking-widest">Active Research Grants
+                        </h3>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-600 px-2 py-0.5 rounded font-bold">14
+                            Active</span>
+                    </div>
+                    <div class="p-0">
+                        <table class="w-full text-left">
+                            <thead
+                                class="bg-slate-50 text-slate-400 text-[9px] uppercase font-bold tracking-widest border-b border-slate-100">
+                                <tr>
+                                    <th class="px-8 py-4">Grant ID</th>
+                                    <th class="px-8 py-4">Faculties</th>
+                                    <th class="px-8 py-4">Total Value</th>
+                                    <th class="px-8 py-4">Disbursed</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-50 text-xs">
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-8 py-4 font-bold text-slate-800">RG-2026-MED-01</td>
+                                    <td class="px-8 py-4 text-slate-500">Medicine</td>
+                                    <td class="px-8 py-4 font-bold">RM 1.2M</td>
+                                    <td class="px-8 py-4">
+                                        <div class="flex items-center gap-2">
+                                            <span class="text-[10px] font-bold">60%</span>
+                                            <div class="flex-1 w-16 bg-slate-100 h-1 rounded-full">
+                                                <div class="bg-emerald-500 h-full w-[60%]"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-8 py-4 font-bold text-slate-800">RG-2026-BIT-04</td>
+                                    <td class="px-8 py-4 text-slate-500">Business & IT</td>
+                                    <td class="px-8 py-4 font-bold">RM 850k</td>
+                                    <td class="px-8 py-4">
+                                        <div class="flex items-center gap-2">
+                                            <span class="text-[10px] font-bold">15%</span>
+                                            <div class="flex-1 w-16 bg-slate-100 h-1 rounded-full">
+                                                <div class="bg-amber-500 h-full w-[15%]"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/50 transition-colors">
+                                    <td class="px-8 py-4 font-bold text-slate-800">RG-2025-SNC-12</td>
+                                    <td class="px-8 py-4 text-slate-500">Basic Sciences</td>
+                                    <td class="px-8 py-4 font-bold">RM 420k</td>
+                                    <td class="px-8 py-4">
+                                        <div class="flex items-center gap-2">
+                                            <span class="text-[10px] font-bold">95%</span>
+                                            <div class="flex-1 w-16 bg-slate-100 h-1 rounded-full">
+                                                <div class="bg-indigo-500 h-full w-[95%]"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statutory & Compliance Section -->
+            <div
+                class="bg-white rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                <div
+                    class="px-8 py-5 border-b border-gray-100 flex justify-between items-center bg-slate-900 text-white">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+                        <h3 class="text-xs font-bold uppercase tracking-wider">Malaysian Statutory & Tax Compliance</h3>
+                    </div>
+                    <span
+                        class="text-[9px] text-emerald-400 font-bold uppercase tracking-widest flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></div> All Filings Up-to-date
+                    </span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-x divide-gray-100">
+                    <div class="p-8 hover:bg-slate-50 transition-colors cursor-pointer group">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">LHDN e-Invoicing
+                        </p>
+                        <h4 class="text-lg font-bold text-slate-800">SST-2026-Q1</h4>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">MATCHED:
+                                RM 242k</div>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-slate-300 group-hover:text-lincoln-red transition-all group-hover:translate-x-1"></i>
+                        </div>
+                    </div>
+                    <div class="p-8 hover:bg-slate-50 transition-colors cursor-pointer group border-x border-gray-100">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">EPF / KWSP Borang
+                            A</p>
+                        <h4 class="text-lg font-bold text-slate-800">February 2026 Batch</h4>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-[10px] font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">READY FOR
+                                UPLOAD</div>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-slate-300 group-hover:text-lincoln-red transition-all group-hover:translate-x-1"></i>
+                        </div>
+                    </div>
+                    <div class="p-8 hover:bg-slate-50 transition-colors cursor-pointer group">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">SOCSO / PERKESO
+                        </p>
+                        <h4 class="text-lg font-bold text-slate-800">March 2026 Forecast</h4>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-[10px] font-bold text-amber-600 bg-amber-50 px-2 py-1 rounded">PENDING
+                                VERIFICATION</div>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-slate-300 group-hover:text-lincoln-red transition-all group-hover:translate-x-1"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

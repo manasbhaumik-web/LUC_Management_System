@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Non-Academic Administration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-lincoln-red text-white h-20 flex-shrink-0 flex items-center justify-between px-8 z-50">
+        <div class="flex items-center gap-4">
+            <div class="h-14">
+                <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+            </div>
+            <div class="hidden lg:block border-l border-white/60 pl-4 leading-tight">
+                <span class="text-xl font-bold text-white tracking-tight uppercase">LUC
+                    ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Institutional
+                        Administration</span></span>
+            </div>
+        </div>
+        <div class="flex items-center gap-6">
+            <div class="hidden md:flex items-center gap-3 bg-white/20 px-4 py-2 rounded-xl border border-white/40 w-80">
+                <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                <input type="text" placeholder="Search staff, board minutes, or contracts..."
+                    class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+            </div>
+            <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                <div class="flex items-center gap-3 cursor-pointer group">
+                    <div class="text-right hidden sm:block">
+                        <p class="text-xs font-bold">Admin Services</p>
+                        <p class="text-[9px] opacity-70 uppercase tracking-widest mt-1">Super Admin</p>
+                    </div>
+                    <div
+                        class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30">
+                        ADM</div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <nav class="bg-white border-b border-gray-200 h-14 flex-shrink-0 flex items-center px-8 shadow-sm">
+        <div class="flex items-center gap-1 h-full">
+
+            <div class="relative group h-full">
+
+            </div>
+
+            <div class="relative group h-full">
+                <button
+                    class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight transition-all">
+                    <i data-lucide="scale" class="w-4 h-4"></i> Governance
+                    <i data-lucide="chevron-down" class="w-3 h-3 opacity-40"></i>
+                </button>
+                <div
+                    class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                    <a href="#" class="block px-4 py-2 hover:bg-slate-50 border-b border-gray-50">
+                        <p class="text-xs font-bold">Board & Senate</p>
+                        <p class="text-[9px] text-gray-400">Minutes & Agenda</p>
+                    </a>
+                    <a href="#" class="block px-4 py-2 hover:bg-slate-50 border-b border-gray-50">
+                        <p class="text-xs font-bold">Policy Vault</p>
+                        <p class="text-[9px] text-gray-400">Institutional SOPs</p>
+                    </a>
+                    <a href="#" class="block px-4 py-2 hover:bg-slate-50">
+                        <p class="text-xs font-bold">Committee Management</p>
+                        <p class="text-[9px] text-gray-400">Tenure Tracking</p>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative group h-full">
+                <button
+                    class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight">
+                    <i data-lucide="users" class="w-4 h-4"></i> Workforce
+                </button>
+            </div>
+
+            <div class="relative group h-full">
+                <button
+                    class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight">
+                    <i data-lucide="briefcase" class="w-4 h-4"></i> Legal
+                </button>
+            </div>
+
+            <div class="relative group h-full">
+                <button
+                    class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight">
+                    <i data-lucide="wallet" class="w-4 h-4"></i> Ledger & Finance
+                </button>
+            </div>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[13px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800">Operational Overview</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest mt-1">Administration / Compliance Audit
+                    </p>
+                </div>
+                <div class="flex gap-3">
+                    <button
+                        class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-xs font-bold text-slate-600 flex items-center gap-2">
+                        <i data-lucide="file-down" class="w-4 h-4"></i> Export Audit Pack
+                    </button>
+                    <button
+                        class="bg-lincoln-red text-white px-5 py-2 rounded-xl text-xs font-bold shadow-lg shadow-red-100">+
+                        New Entry</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm border-l-4 border-l-red-500">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Active Contracts</p>
+                    <h3 class="text-3xl font-bold text-slate-800">142</h3>
+                    <p class="text-[10px] text-red-500 font-bold mt-2 uppercase">12 Expiring Soon</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Board Resolutions</p>
+                    <h3 class="text-3xl font-bold text-slate-800">89%</h3>
+                    <p class="text-[10px] text-emerald-500 font-bold mt-2 uppercase">Implementation Rate</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Staff Workload</p>
+                    <h3 class="text-3xl font-bold text-slate-800">74%</h3>
+                    <p class="text-[10px] text-blue-500 font-bold mt-2 uppercase">Average Capacity</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Server Latency</p>
+                    <h3 class="text-3xl font-bold text-emerald-600">42ms</h3>
+                    <p class="text-[10px] text-gray-400 font-bold mt-2 uppercase tracking-tighter">Normal Status</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+                <div class="px-8 py-5 border-b border-gray-100 bg-gray-50/50 flex justify-between items-center">
+                    <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider">Pending Board Action Items
+                    </h3>
+                </div>
+                <table class="w-full text-left">
+                    <thead
+                        class="bg-white text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                        <tr>
+                            <th class="px-8 py-5">Meeting ID</th>
+                            <th class="px-8 py-5">Resolution Task</th>
+                            <th class="px-8 py-5">Assigned Owner</th>
+                            <th class="px-8 py-5">Status</th>
+                            <th class="px-8 py-5 text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-50 text-sm">
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="px-8 py-4 font-bold text-slate-800">SEN-2026/01</td>
+                            <td class="px-8 py-4">
+                                <p class="font-bold text-slate-700">Digital Exam Policy Review</p>
+                                <p class="text-[10px] text-gray-400 uppercase">Clause 4.2 Security Protocol</p>
+                            </td>
+                            <td class="px-8 py-4 text-slate-500">Registrar Office</td>
+                            <td class="px-8 py-4">
+                                <span
+                                    class="px-3 py-1 bg-amber-50 text-amber-600 text-[10px] font-bold rounded-full uppercase border border-amber-100">In
+                                    Review</span>
+                            </td>
+                            <td class="px-8 py-4 text-right">
+                                <button class="text-gray-400 hover:text-lincoln-red"><i data-lucide="more-horizontal"
+                                        class="w-5 h-5"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

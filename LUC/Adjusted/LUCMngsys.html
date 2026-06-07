@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | System Overview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto Condensed', sans-serif; }
+        .bg-lincoln-red { background-color: #ff0100; }
+        .text-lincoln-red { color: #ff0100; }
+        .hover-lincoln-red:hover { background-color: #A31F24; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+					<span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Management System</span></span>
+                    
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search records, IDs, or staff..." class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+                
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="bell" class="w-5 h-5"></i>
+                        <span class="absolute top-2 right-2 w-2 h-2 bg-yellow-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">Dr. Sarah Jenkins</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">Super Admin</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">SJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm">
+            
+            <nav class="flex items-center gap-1 h-full">
+                <a href="LUCMngsys.html" class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight">
+                    <i data-lucide="layout-dashboard" class="w-4 h-4"></i> DASHBOARD
+                </a>
+
+                <div class="relative group h-full">
+                    <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="graduation-cap" class="w-4 h-4"></i> ACADEMIC
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+                    
+                    <div class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+        
+        <div class="flex">
+            <div class="w-40 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                <div class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                    <i data-lucide="graduation-cap" class="w-5 h-5 text-lincoln-red"></i>
+                </div>
+                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">Academic Hub</h4>
+                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Centralized management for students, faculty, and learning resources.</p>
+            </div>
+
+            <div class="flex-1 p-6">
+                <div class="flex items-center justify-between mb-4 px-2">
+                    <span class="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold">University Core Modules</span>
+                    <span class="text-[10px] text-lincoln-red font-bold bg-red-50 px-2 py-0.5 rounded">2026 Updated</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                    <a href="Academic/StudentMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="users" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Student Management</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Directory, intake, and records.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/CourseMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="book-open" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Courses & Syllabuses</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Curriculum and modules.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/AcdDeptMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="building" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Departments</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Faculties and divisions.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/AccFclt&StuffMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="user-cog" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Faculty Members</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Staff and lecturer profiles.</p>
+                        </div>
+                    </a>
+
+                    <a href="LMS/LMSDashboard.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="monitor" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">E-Learning (LMS)</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Portal management.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/Exams&GradeMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="file-check" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Examinations</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Grades and seating.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/ResearchMng.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="microscope" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Research & Thesis</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Publications & thesis tracking.</p>
+                        </div>
+                    </a>
+
+                    <a href="Academic/ScholarshipMng.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="award" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Scholarships & Grants</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Financial aid & sponsorships.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="library" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Library & Resources</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Digital catalogs & assets.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="graduation-cap" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Alumni Relations</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Network & career services.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 border-t border-slate-100 p-4 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <a href="#" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="library" class="w-3.5 h-3.5"></i> Library Assets
+                </a>
+                <a href="#" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Convocation
+                </a>
+            </div>
+            <a href="Academic/AcademicCalendar.html" class="text-[10px] font-bold text-lincoln-red hover:underline uppercase tracking-widest block text-right">
+                Academic Calendar 2026 →
+            </a>
+        </div>
+    </div>
+                </div>
+
+                <div class="relative group h-full">
+    
+	<button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[12px] font-bold uppercase tracking-tight">                        <i data-lucide="building-2" class="w-4 h-4"></i> NON-ACADEMIC
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+    
+    <div class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+        
+        <div class="flex">
+            <div class="w-40 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                <div class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                    <i data-lucide="briefcase" class="w-5 h-5 text-blue-600"></i>
+                </div>
+                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">Operations Hub</h4>
+                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Managing the infrastructure, finance, and people that power the academy.</p>
+            </div>
+
+            <div class="flex-1 p-6">
+                <div class="flex items-center justify-between mb-4 px-2">
+                    <span class="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold">Institutional Management</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                    <a href="NonAcademic/NonAcdAdminMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Administration</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Governance & office ops.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/FinanceMngSys.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                            <i data-lucide="credit-card" class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Finance</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Payroll, fees & audits.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/HrMgnSystem.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                            <i data-lucide="users-round" class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Human Resource</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Staffing & performance.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/MarketingMgnSystem.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-orange-200 group-hover/item:bg-orange-50 transition-colors">
+                            <i data-lucide="megaphone" class="w-4 h-4 text-slate-500 group-hover/item:text-orange-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Marketing</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Campaigns & branding.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/AgencyMgnSystem.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-purple-200 group-hover/item:bg-purple-50 transition-colors">
+                            <i data-lucide="handshake" class="w-4 h-4 text-slate-500 group-hover/item:text-purple-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Agents & Agencies</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Partner & recruit management.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/Transportmgmt.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-amber-200 group-hover/item:bg-amber-50 transition-colors">
+                            <i data-lucide="truck" class="w-4 h-4 text-slate-500 group-hover/item:text-amber-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Transport & Logistics</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Fleet & dispatch tracking.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/HostelMgmt.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-rose-200 group-hover/item:bg-rose-50 transition-colors">
+                            <i data-lucide="home" class="w-4 h-4 text-slate-500 group-hover/item:text-rose-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Hostel Management</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Accommodations & occupancy.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/CampusSecurity.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-slate-400 group-hover/item:bg-slate-100 transition-colors">
+                            <i data-lucide="shield" class="w-4 h-4 text-slate-500 group-hover/item:text-slate-800"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Campus Security</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Access control & patrols.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/FacilityBooking.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-cyan-200 group-hover/item:bg-cyan-50 transition-colors">
+                            <i data-lucide="calendar-check" class="w-4 h-4 text-slate-500 group-hover/item:text-cyan-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Facility Booking</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Venues & equipment.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/ProcurementPortal.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-fuchsia-200 group-hover/item:bg-fuchsia-50 transition-colors">
+                            <i data-lucide="shopping-cart" class="w-4 h-4 text-slate-500 group-hover/item:text-fuchsia-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Procurement</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Purchasing & vendors.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 border-t border-slate-100 p-4 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <a href="NonAcademic/HostelMgmt.html" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="home" class="w-3.5 h-3.5"></i> Hostels & Inventory
+                </a>
+                <a href="NonAcademic/fleetMaitenace.html" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="wrench" class="w-3.5 h-3.5"></i> Maintenance
+                </a>
+            </div>
+            <button class="text-[10px] font-bold text-blue-600 hover:underline uppercase tracking-widest">
+                Resource Center →
+            </button>
+        </div>
+    </div>
+</div>
+
+                
+<div class="relative group h-full">
+    
+    <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="bar-chart-3" class="w-4 h-4"></i> 
+        REPORT & ANALYSIS
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+    <div class="absolute left-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+        
+        <div class="flex">
+            <div class="w-40 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                <div class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                    <i data-lucide="pie-chart" class="w-5 h-5 text-indigo-600"></i>
+                </div>
+                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">Intelligence Hub</h4>
+                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Advanced analytics and automated reporting for data-driven decisions.</p>
+            </div>
+
+            <div class="flex-1 p-6">
+                <div class="flex items-center justify-between mb-4 px-2">
+                    <span class="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold">Analytics Engine</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                    <a href="NonAcademic/Reports&Analysia.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-indigo-200 group-hover/item:bg-indigo-50 transition-colors">
+                            <i data-lucide="file-spreadsheet" class="w-4 h-4 text-slate-500 group-hover/item:text-indigo-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Academic Reports</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Grades, attendance & graduation lists.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/OperationalAnalytics.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-slate-200 group-hover/item:bg-slate-100 transition-colors">
+                            <i data-lucide="clipboard-list" class="w-4 h-4 text-slate-500 group-hover/item:text-slate-800"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Operational Reports</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Finance, HR & logistics summaries.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/AcademicAnalytics.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-violet-200 group-hover/item:bg-violet-50 transition-colors">
+                            <i data-lucide="trending-up" class="w-4 h-4 text-slate-500 group-hover/item:text-violet-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Academic Analysis</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Student performance & churn trends.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/OperationalAnalytics.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                            <i data-lucide="line-chart" class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Operational Analysis</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Revenue forecasting & resource ROI.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/FinanceReports.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                            <i data-lucide="dollar-sign" class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Financial Reports</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Budgets, expenses & audits.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/ComplienceReport.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-rose-200 group-hover/item:bg-rose-50 transition-colors">
+                            <i data-lucide="check-square" class="w-4 h-4 text-slate-500 group-hover/item:text-rose-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">Compliance & Audit</p>
+                                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-300 opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all"></i>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">MQA & regulatory adherence.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 border-t border-slate-100 p-4 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <a href="#" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="download-cloud" class="w-3.5 h-3.5"></i> Export All Data
+                </a>
+                <a href="#" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i> Schedule Reports
+                </a>
+            </div>
+            <button class="text-[10px] font-bold text-indigo-600 hover:underline uppercase tracking-widest">
+                System Audit Logs →
+            </button>
+        </div>
+    </div>
+</div>
+<div class="relative group h-full">
+  
+	<button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-200 transition text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="globe" class="w-4 h-4"></i> 
+        WEB ADMIN
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+    
+    <div class="absolute right-0 top-full w-[42rem] bg-white border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-xl mt-0 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100] overflow-hidden">
+        
+        <div class="flex">
+            <div class="w-40 bg-slate-50/80 border-r border-slate-100 p-6 hidden lg:block">
+                <div class="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4">
+                    <i data-lucide="layout" class="w-5 h-5 text-amber-600"></i>
+                </div>
+                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-wider leading-tight">Digital Gateways</h4>
+                <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">Managing public content, role-specific portals, and the virtual campus.</p>
+            </div>
+
+            <div class="flex-1 p-6">
+                <div class="flex items-center justify-between mb-4 px-2">
+                    <span class="text-[10px] uppercase tracking-[0.15em] text-slate-400 font-bold">Portal & Site Control</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-4 gap-y-1">
+                    <a href="NonAcademic/App&PortalMng.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-amber-200 group-hover/item:bg-amber-50 transition-colors">
+                            <i data-lucide="browser" class="w-4 h-4 text-slate-500 group-hover/item:text-amber-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800 text-sm tracking-tight">Main Website</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Public CMS & site content.</p>
+                        </div>
+                    </a>
+
+                    <a href="LMS/LMSDashboard.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-teal-200 group-hover/item:bg-teal-50 transition-colors">
+                            <i data-lucide="monitor-play" class="w-4 h-4 text-slate-500 group-hover/item:text-teal-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-1.5">
+                                <p class="font-bold text-slate-800 text-sm tracking-tight">E-Learning Portal</p>
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Virtual campus & LMS hub.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/stdportal.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-red-200 group-hover/item:bg-red-50 transition-colors">
+                            <i data-lucide="user" class="w-4 h-4 text-slate-500 group-hover/item:text-lincoln-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800 text-sm tracking-tight">Student Portal</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Student self-service & results.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/Facultyportal.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-blue-200 group-hover/item:bg-blue-50 transition-colors">
+                            <i data-lucide="graduation-cap" class="w-4 h-4 text-slate-500 group-hover/item:text-blue-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800 text-sm tracking-tight">Faculty Portal</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Lecturer tools & attendance.</p>
+                        </div>
+                    </a>
+
+                    <a href="NonAcademic/NonAcdstaffMgmt.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-emerald-200 group-hover/item:bg-emerald-50 transition-colors">
+                            <i data-lucide="contact-2" class="w-4 h-4 text-slate-500 group-hover/item:text-emerald-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800 text-sm tracking-tight">Staff Portal</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Internal HR & communications.</p>
+                        </div>
+                    </a>
+
+                    <a href="SystemControl.html" class="flex items-start gap-4 px-3 py-3 rounded-xl hover:bg-slate-50 group/item transition-all border border-transparent hover:border-slate-100">
+                        <div class="mt-0.5 w-9 h-9 rounded-lg bg-white border border-slate-100 flex items-center justify-center shadow-sm group-hover/item:border-slate-800 group-hover/item:bg-slate-900 transition-colors">
+                            <i data-lucide="settings-2" class="w-4 h-4 text-slate-500 group-hover/item:text-white"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800 text-sm tracking-tight">System Admin Portal</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">Global config & permissions.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 border-t border-slate-100 p-4 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <p class="text-[10px] text-slate-400 font-medium">Server: <span class="text-emerald-600 font-bold uppercase">Online</span></p>
+                <a href="#" class="text-[11px] font-bold text-slate-500 hover:text-lincoln-red transition flex items-center gap-1">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Security Status
+                </a>
+            </div>
+            <button class="text-[10px] font-bold text-amber-600 hover:underline uppercase tracking-widest">
+                Domain Manager →
+            </button>
+        </div>
+    </div>
+    
+    
+</div>
+                
+            </nav>
+
+            <button class="bg-lincoln-red text-white px-5 py-2 rounded-lg text-xs font-bold flex items-center gap-2 hover-lincoln-red transition shadow-lg shadow-red-100">
+                <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> Quick Entry
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 tracking-tight">System Overview</h2>
+                <p class="text-gray-500 text-sm">Welcome back. Here is what's happening in the academy today.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-4"><i data-lucide="users" class="w-5 h-5"></i></div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Total Students</p>
+                    <h3 class="text-2xl font-bold text-slate-800">12,450</h3>
+                    <p class="text-green-500 text-xs mt-1 font-bold">↑ 12%</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="w-10 h-10 bg-purple-50 text-purple-600 rounded-lg flex items-center justify-center mb-4"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Active Faculty</p>
+                    <h3 class="text-2xl font-bold text-slate-800">842</h3>
+                    <p class="text-gray-400 text-xs mt-1 font-medium">3 New this month</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="w-10 h-10 bg-orange-50 text-orange-600 rounded-lg flex items-center justify-center mb-4"><i data-lucide="book-open" class="w-5 h-5"></i></div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Live Courses</p>
+                    <h3 class="text-2xl font-bold text-slate-800">156</h3>
+                    <p class="text-gray-400 text-xs mt-1 font-medium">Fall Semester 2026</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
+                        <span class="font-bold text-sm">RM</span>
+                    </div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Rev. Collected</p>
+                    <h3 class="text-2xl font-bold text-slate-800">RM 4.2M</h3>
+                    <p class="text-emerald-500 text-xs mt-1 font-bold">92% of target</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                <div class="p-5 px-8 border-b border-gray-50 flex justify-between items-center">
+                    <h3 class="text-sm font-bold text-slate-800">Recent Enrollments</h3>
+                    <button class="text-lincoln-red text-xs font-bold hover:underline">View All</button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50/50 text-gray-400 text-[10px] uppercase font-bold tracking-widest">
+                            <tr>
+                                <th class="px-8 py-4">Student</th>
+                                <th class="px-8 py-4">Department</th>
+                                <th class="px-8 py-4">Status</th>
+                                <th class="px-8 py-4">GPA</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-50">
+                            <tr class="hover:bg-gray-50/30 transition">
+                                <td class="px-8 py-4 flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-full bg-gray-200 overflow-hidden"><img src="https://i.pravatar.cc/150?u=jordan" alt=""></div>
+                                    <div><p class="text-sm font-bold text-slate-800">Jordan Vanes</p><p class="text-[10px] text-gray-400">ID: #2026-001</p></div>
+                                </td>
+                                <td class="px-8 py-4 text-sm text-gray-600">Computer Science</td>
+                                <td class="px-8 py-4"><span class="px-3 py-1 bg-green-100 text-green-700 text-[10px] font-bold rounded-full uppercase">Enrolled</span></td>
+                                <td class="px-8 py-4 text-sm font-bold text-slate-800">3.85</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

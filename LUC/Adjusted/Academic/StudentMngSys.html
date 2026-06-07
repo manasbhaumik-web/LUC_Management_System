@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | Student Directory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .hover-lincoln-red:hover {
+            background-color: #A31F24;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+                    <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                        ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Student
+                            Management System</span></span>
+
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div
+                    class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search records, IDs, or staff..."
+                        class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="bell" class="w-5 h-5"></i>
+                        <span
+                            class="absolute top-2 right-2 w-2 h-2 bg-yellow-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">Dr. Sarah Jenkins</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">Super Admin</p>
+                        </div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">
+                            SJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+            <nav class="flex items-center gap-1 h-full">
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight transition-all">
+                        <i data-lucide="contact-2" class="w-3 h-3"></i> Directory
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-80 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <div class="px-5 pb-2 mb-1 border-b border-gray-50">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Records Management
+                            </p>
+                        </div>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-blue-50 text-blue-600 rounded-lg group-hover/item:bg-blue-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="users" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Master Registry</p>
+                                <p class="text-[11px] text-gray-400">Search profiles & enrollment history</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-emerald-50 text-emerald-600 rounded-lg group-hover/item:bg-emerald-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Verification Status</p>
+                                <p class="text-[11px] text-gray-400">KYC & original document checks</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i> Admissions
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-80 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <div class="px-5 pb-2 mb-1 border-b border-gray-50">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Intake Funnel</p>
+                        </div>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-indigo-50 text-indigo-600 rounded-lg group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="file-plus" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Application Review</p>
+                                <p class="text-[11px] text-gray-400">Pending approvals & offers</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-purple-50 text-purple-600 rounded-lg group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Intake Planning</p>
+                                <p class="text-[11px] text-gray-400">Session quotas & deadline management</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="graduation-cap" class="w-4 h-4"></i> Standing
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-80 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <div class="px-5 pb-2 mb-1 border-b border-gray-50">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Performance Track
+                            </p>
+                        </div>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-amber-50 text-amber-600 rounded-lg group-hover/item:bg-amber-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="trending-up" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">CGPA Monitoring</p>
+                                <p class="text-[11px] text-gray-400">Credit audits & grade distribution</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-rose-50 text-rose-600 rounded-lg group-hover/item:bg-rose-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="alert-circle" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Probation List</p>
+                                <p class="text-[11px] text-gray-400">Risk alerts & intervention tracking</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="wallet" class="w-4 h-4"></i> Ledger
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute left-0 top-full w-80 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <div class="px-5 pb-2 mb-1 border-b border-gray-50">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Financial Accounts
+                            </p>
+                        </div>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-teal-50 text-teal-600 rounded-lg group-hover/item:bg-teal-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="receipt" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Outstanding Balances</p>
+                                <p class="text-[11px] text-gray-400">Aging reports & payment follow-ups</p>
+                            </div>
+                        </a>
+                        <a href="ScholarshipMng.html"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-purple-50 text-purple-600 rounded-lg group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="award" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Scholarships</p>
+                                <p class="text-[11px] text-gray-400">Financial aid & meritorious awards</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-orange-50 text-orange-600 rounded-lg group-hover/item:bg-orange-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="credit-card" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Payment Gateway</p>
+                                <p class="text-[11px] text-gray-400">Manual adjustments & transaction logs</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 hover:text-lincoln-red hover:border-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> Documents
+                        <i data-lucide="chevron-down"
+                            class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+                    </button>
+                    <div
+                        class="absolute right-0 top-full w-80 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-4 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                        <div class="px-5 pb-2 mb-1 border-b border-gray-50">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Issuance &
+                                Certification</p>
+                        </div>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-red-50 text-red-600 rounded-lg group-hover/item:bg-red-600 group-hover/item:text-white transition-colors">
+                                <i data-lucide="scroll" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Transcripts & Awards</p>
+                                <p class="text-[11px] text-gray-400">Batch printing & digital issuance</p>
+                            </div>
+                        </a>
+                        <a href="#"
+                            class="flex items-start gap-4 px-5 py-3 hover:bg-slate-50 transition-all group/item">
+                            <div
+                                class="p-2 bg-slate-100 text-slate-600 rounded-lg group-hover/item:bg-slate-800 group-hover/item:text-white transition-colors">
+                                <i data-lucide="stamp" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Certified True Copies</p>
+                                <p class="text-[11px] text-gray-400">Verification log & official stamping</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="AcademicCalendar.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="calendar-days" class="w-4 h-4 text-slate-400"></i> Calendar
+                    </a>
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+                <button onclick="toggleAddStudentModal()"
+                    class="bg-lincoln-red text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 shadow-lg shadow-red-100 hover:bg-[#A31F24] transition-all shrink-0">
+                    <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> Add Student
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-6">
+
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-800">Student Directory</h1>
+                    <p class="text-sm text-slate-500">Managing <span id="total-records-count">12,450</span> active
+                        records for Spring 2026</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <i data-lucide="search"
+                            class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400"></i>
+                        <input type="text" placeholder="Search by ID, Name, or Passport..."
+                            class="pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm w-72 focus:ring-2 focus:ring-red-100 outline-none transition-all">
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="p-2 bg-blue-50 text-blue-600 rounded-lg group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="users" class="w-5 h-5 group-hover:scale-110 transition-transform duration-300"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest group-hover:text-blue-600 transition-colors">Active Total</span>
+                    </div>
+                    <h3 class="text-2xl font-bold" id="stats-active-total">8,420</h3>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="p-2 bg-emerald-50 text-emerald-600 rounded-lg group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="check-circle" class="w-5 h-5 group-hover:scale-110 transition-transform duration-300"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest group-hover:text-emerald-600 transition-colors">Fully Enrolled</span>
+                    </div>
+                    <h3 class="text-2xl font-bold" id="stats-fully-enrolled">7,102</h3>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="p-2 bg-amber-50 text-amber-600 rounded-lg group-hover:bg-amber-600 group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="clock" class="w-5 h-5 group-hover:scale-110 transition-transform duration-300"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest group-hover:text-amber-600 transition-colors">Pending Intake</span>
+                    </div>
+                    <h3 class="text-2xl font-bold" id="stats-pending-intake">1,218</h3>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 cursor-pointer group">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="p-2 bg-red-50 text-red-600 rounded-lg group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="alert-circle" class="w-5 h-5 group-hover:scale-110 transition-transform duration-300"></i>
+                        </div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest group-hover:text-red-600 transition-colors">Fee Overdue</span>
+                    </div>
+                    <h3 class="text-2xl font-bold" id="stats-fee-overdue">402</h3>
+                </div>
+            </div>
+
+            <div
+                class="bg-white p-4 rounded-2xl border border-slate-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] flex flex-wrap items-center gap-4">
+                <div class="flex items-center gap-2 px-3 py-1.5 bg-slate-50 rounded-lg border border-slate-100">
+                    <span class="text-[11px] font-bold text-slate-400 uppercase">Faculty:</span>
+                    <select class="bg-transparent text-sm font-bold text-slate-600 outline-none">
+                        <option>All Faculties</option>
+                        <option>Medicine</option>
+                        <option>Business</option>
+                    </select>
+                </div>
+                <div class="flex items-center gap-2 px-3 py-1.5 bg-slate-50 rounded-lg border border-slate-100">
+                    <span class="text-[11px] font-bold text-slate-400 uppercase">Status:</span>
+                    <select class="bg-transparent text-sm font-bold text-slate-600 outline-none">
+                        <option>Active</option>
+                        <option>Suspended</option>
+                        <option>Alumni</option>
+                    </select>
+                </div>
+                <div class="h-8 border-r border-slate-200 mx-2"></div>
+                <button
+                    class="text-slate-500 text-xs font-bold hover:text-lincoln-red flex items-center gap-2 transition">
+                    <i data-lucide="filter-x" class="w-4 h-4"></i> Clear All Filters
+                </button>
+                <div class="ml-auto flex items-center gap-2">
+                    <button class="p-2 text-slate-400 hover:text-slate-600 transition"><i data-lucide="download"
+                            class="w-5 h-5"></i></button>
+                    <button class="p-2 text-slate-400 hover:text-slate-600 transition"><i data-lucide="printer"
+                            class="w-5 h-5"></i></button>
+                </div>
+            </div>
+
+            <div
+                class="bg-white rounded-2xl border border-slate-200 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-200">
+                                <th class="px-6 py-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                    Student Information</th>
+                                <th class="px-6 py-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                    Program & Semester</th>
+                                <th class="px-6 py-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                    Status</th>
+                                <th class="px-6 py-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                    Finance</th>
+                                <th
+                                    class="px-6 py-4 text-right text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                    Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="student-list" class="divide-y divide-slate-100">
+                            <!-- Dynamic Content -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
+                    <span class="text-xs font-bold text-slate-500 uppercase tracking-widest">Showing <span
+                            id="start-range">1</span> to <span id="end-range">10</span> of <span
+                            id="total-footer-count">12,450</span>
+                        records</span>
+                    <div class="flex items-center gap-2" id="pagination-controls">
+                        <!-- Dynamic Pagination -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    <!-- Add Student Modal -->
+    <div id="add-student-modal" class="fixed inset-0 z-[200] hidden">
+        <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" onclick="toggleAddStudentModal()"></div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden border border-slate-200">
+            <div class="px-8 py-5 border-b border-slate-100 bg-slate-50/50 flex justify-between items-center">
+                <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider">Enroll New Student</h3>
+                <button onclick="toggleAddStudentModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x"
+                        class="w-5 h-5"></i></button>
+            </div>
+            <form id="add-student-form" class="p-8 space-y-4">
+                <div class="space-y-1.5">
+                    <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Full Name</label>
+                    <input type="text" name="name" required
+                        class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-red-100 transition-all">
+                </div>
+                <div class="space-y-1.5">
+                    <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Program /
+                        Course</label>
+                    <input type="text" name="course" required
+                        class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-red-100 transition-all">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-1.5">
+                        <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Passport /
+                            ID</label>
+                        <input type="text" name="id" placeholder="LUC-2026-XXXX"
+                            class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-red-100 transition-all">
+                    </div>
+                    <div class="space-y-1.5">
+                        <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Status</label>
+                        <select name="status"
+                            class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-red-100 transition-all">
+                            <option value="Active">Active</option>
+                            <option value="Pending">Pending</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit"
+                    class="w-full bg-lincoln-red text-white py-3 rounded-xl text-sm font-bold shadow-lg shadow-red-100 hover:bg-[#A31F24] transition-all mt-4">
+                    COMPLETE ENROLLMENT
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/db-emulator.js"></script>
+    <script src="../js/presentation-logic.js"></script>
+    <script>
+        lucide.createIcons();
+        const toggleAddStudentModal = () => {
+            const modal = document.getElementById('add-student-modal');
+            modal.classList.toggle('hidden');
+        };
+        let currentPage = 1;
+        const pageSize = 10;
+
+        const renderStudents = () => {
+            const allStudents = LUC_DB.findAll('students');
+
+            // Update Stats Dynamically
+            const activeCount = allStudents.filter(s => s.status === 'Active').length;
+            const probationCount = allStudents.filter(s => s.status === 'Probation').length;
+            const pendingCount = allStudents.filter(s => s.status === 'Pending').length;
+
+            if (document.getElementById('total-records-count'))
+                document.getElementById('total-records-count').textContent = allStudents.length.toLocaleString();
+            if (document.getElementById('stats-active-total'))
+                document.getElementById('stats-active-total').textContent = allStudents.length.toLocaleString();
+            if (document.getElementById('stats-fully-enrolled'))
+                document.getElementById('stats-fully-enrolled').textContent = activeCount.toLocaleString();
+            if (document.getElementById('stats-pending-intake'))
+                document.getElementById('stats-pending-intake').textContent = pendingCount.toLocaleString();
+            if (document.getElementById('stats-fee-overdue'))
+                document.getElementById('stats-fee-overdue').textContent = probationCount.toLocaleString();
+            if (document.getElementById('total-footer-count'))
+                document.getElementById('total-footer-count').textContent = allStudents.length.toLocaleString();
+
+            // Pagination Logic
+            const totalPages = Math.ceil(allStudents.length / pageSize);
+            const startIndex = (currentPage - 1) * pageSize;
+            const endIndex = Math.min(startIndex + pageSize, allStudents.length);
+            const paginatedStudents = allStudents.slice(startIndex, endIndex);
+
+            if (document.getElementById('start-range'))
+                document.getElementById('start-range').textContent = startIndex + 1;
+            if (document.getElementById('end-range'))
+                document.getElementById('end-range').textContent = endIndex;
+
+            const container = document.getElementById('student-list');
+            if (container) {
+                container.innerHTML = paginatedStudents.map((stu, index) => `
+                    <tr class="hover:bg-slate-50 transition-colors group cursor-pointer">
+                        <td class="px-6 py-4">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 font-bold border-2 border-white shadow-sm overflow-hidden group-hover:shadow-md group-hover:border-slate-100 transition-all">
+                                    <input type="checkbox" class="hidden">
+                                    <img src="https://i.pravatar.cc/100?u=${stu.id}" alt="Student" class="group-hover:scale-110 transition-transform duration-500">
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-800 group-hover:text-lincoln-red transition-colors">${stu.name}</p>
+                                    <p class="text-[11px] text-slate-400">ID: ${stu.id}</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <p class="text-sm text-slate-700 font-medium">${stu.course}</p>
+                            <p class="text-[11px] text-slate-400">Year 1, Semester 1</p>
+                        </td>
+                        <td class="px-6 py-4">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full ${stu.status === 'Active' ? 'bg-emerald-50 text-emerald-600' : (stu.status === 'Probation' ? 'bg-amber-50 text-amber-600' : 'bg-blue-50 text-blue-600')} text-[10px] font-bold uppercase transition-colors">
+                                <span class="w-1.5 h-1.5 rounded-full ${stu.status === 'Active' ? 'bg-emerald-600' : (stu.status === 'Probation' ? 'bg-amber-600' : 'bg-blue-600')}"></span> ${stu.status}
+                            </span>
+                        </td>
+                        <td class="px-6 py-4">
+                            <span class="text-sm font-bold text-slate-800">RM 0.00</span>
+                            <p class="text-[9px] text-emerald-500 font-bold uppercase">No Dues</p>
+                        </td>
+                        <td class="px-6 py-4 text-right">
+                            <button class="p-2 bg-white border border-transparent hover:border-slate-200 hover:shadow-sm rounded-lg transition-all opacity-0 group-hover:opacity-100 focus:opacity-100">
+                                <i data-lucide="more-vertical" class="w-4 h-4 text-slate-400 hover:text-slate-700"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `).join('');
+                if (window.lucide) window.lucide.createIcons();
+            }
+
+            // Render Pagination Controls
+            renderPaginationControls(totalPages);
+        };
+
+        const renderPaginationControls = (totalPages) => {
+            const controls = document.getElementById('pagination-controls');
+            if (!controls) return;
+
+            let html = `
+                <button onclick="changePage(${currentPage - 1})" class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-bold disabled:opacity-50" ${currentPage === 1 ? 'disabled' : ''}>Prev</button>
+            `;
+
+            // Simple pagination showing current, first, last and dots
+            for (let i = 1; i <= totalPages; i++) {
+                if (i === 1 || i === totalPages || (i >= currentPage - 1 && i <= currentPage + 1)) {
+                    html += `<button onclick="changePage(${i})" class="px-3 py-1 ${currentPage === i ? 'bg-lincoln-red text-white border-lincoln-red' : 'bg-white border-slate-200'} border rounded text-xs font-bold transition-all">${i}</button>`;
+                } else if (i === currentPage - 2 || i === currentPage + 2) {
+                    html += `<span class="text-slate-400 px-1">...</span>`;
+                }
+            }
+
+            html += `
+                <button onclick="changePage(${currentPage + 1})" class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-bold disabled:opacity-50" ${currentPage === totalPages ? 'disabled' : ''}>Next</button>
+            `;
+            controls.innerHTML = html;
+        };
+
+        const changePage = (page) => {
+            currentPage = page;
+            renderStudents();
+            document.querySelector('main').scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        window.addEventListener('DOMContentLoaded', renderStudents);
+        window.addEventListener('luc:form-submitted', (e) => {
+            const data = e.detail;
+            if (data.name && data.course) {
+                LUC_DB.save('students', data);
+                const stats = LUC_DB.getStats();
+                if (stats) LUC_DB.updateStats({ active_students: (stats.active_students || 0) + 1 });
+                renderStudents();
+                toggleAddStudentModal();
+            }
+        });
+    </script>
+</body>
+
+</html>

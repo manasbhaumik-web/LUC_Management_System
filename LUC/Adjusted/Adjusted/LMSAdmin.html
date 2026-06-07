@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | LMS Admin Control</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto Condensed', sans-serif; }
+        .bg-lincoln-red { background-color: #C1272D; }
+        .text-lincoln-red { color: #C1272D; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14 bg-white p-1 rounded-sm shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_M3938I4E_j5L5t98t9p3W6I6rRz4rE_vIg&s" alt="Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/20 pl-4">
+                    <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">Lincoln UC<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">LMS Admin Panel</span></span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <div class="flex flex-col items-end mr-4">
+                        <span class="text-[10px] text-white/70 font-bold uppercase tracking-widest">Server Status</span>
+                        <span class="text-xs text-emerald-400 font-bold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></span> Optimal
+                        </span>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white text-xs font-bold border border-white/30">IT</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+            <nav class="flex items-center gap-1 h-full">
+                <a href="#" class="flex items-center gap-2 px-4 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-sm">
+                    <i data-lucide="gauge" class="w-4 h-4"></i> System Health
+                </a>
+                <a href="#" class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition text-sm font-medium">
+                    <i data-lucide="layers" class="w-4 h-4"></i> Course Catalog
+                </a>
+                <a href="#" class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition text-sm font-medium">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i> MQA Compliance
+                </a>
+                <a href="#" class="flex items-center gap-2 px-4 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition text-sm font-medium">
+                    <i data-lucide="settings-2" class="w-4 h-4"></i> Settings
+                </a>
+            </nav>
+            <div class="flex gap-2">
+                <button class="bg-slate-800 text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 hover:bg-slate-900 transition">
+                    <i data-lucide="database-backup" class="w-3.5 h-3.5"></i> Manual Backup
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800 tracking-tight">System Infrastructure & Course Governance</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest">Network / Academic Quality Control</p>
+                </div>
+                <div class="flex items-center gap-4 bg-white p-3 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-right">
+                        <p class="text-[10px] font-bold text-gray-400 uppercase">Current Concurrent Users</p>
+                        <p class="text-lg font-bold text-slate-800">1,482 <span class="text-xs font-normal text-gray-400">/ 5,000 Limit</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Total Digital Modules</p>
+                    <h3 class="text-2xl font-bold text-slate-800">842</h3>
+                    <p class="text-emerald-500 text-xs mt-2 font-bold flex items-center gap-1">
+                        <i data-lucide="check-circle" class="w-3 h-3"></i> 94% Material Ready
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Storage Utilization</p>
+                    <h3 class="text-2xl font-bold text-slate-800">2.4 TB</h3>
+                    <p class="text-orange-500 text-xs mt-2 font-bold">78% of Cloud Capacity</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">License Expiry</p>
+                    <h3 class="text-2xl font-bold text-slate-800">284 Days</h3>
+                    <p class="text-gray-400 text-xs mt-2">Enterprise Plan A-1</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Pending Syncs</p>
+                    <h3 class="text-2xl font-bold text-blue-600">04 Errors</h3>
+                    <p class="text-gray-400 text-xs mt-2">SIS Data Integration</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <div class="lg:col-span-2 bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                    <div class="p-6 px-8 border-b border-gray-50 flex justify-between items-center">
+                        <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest">Faculty Course Readiness</h3>
+                        <button class="text-[10px] font-bold text-lincoln-red uppercase">Notify Deans</button>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead class="bg-gray-50/50 text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                                <tr>
+                                    <th class="px-8 py-4">Faculty</th>
+                                    <th class="px-8 py-4">LMS Adoption</th>
+                                    <th class="px-8 py-4">Avg. Quiz Score</th>
+                                    <th class="px-8 py-4">MQA Audit</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-50 text-sm">
+                                <tr class="hover:bg-gray-50/30 transition">
+                                    <td class="px-8 py-4 font-bold text-slate-800">Medicine</td>
+                                    <td class="px-8 py-4">
+                                        <div class="w-full h-1.5 bg-gray-100 rounded-full">
+                                            <div class="bg-emerald-500 h-full" style="width: 98%"></div>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-500 font-medium">84%</td>
+                                    <td class="px-8 py-4">
+                                        <span class="px-2 py-1 bg-emerald-100 text-emerald-700 text-[10px] font-bold rounded">VERIFIED</span>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/30 transition">
+                                    <td class="px-8 py-4 font-bold text-slate-800">Engineering</td>
+                                    <td class="px-8 py-4">
+                                        <div class="w-full h-1.5 bg-gray-100 rounded-full">
+                                            <div class="bg-blue-500 h-full" style="width: 72%"></div>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-4 text-gray-500 font-medium">71%</td>
+                                    <td class="px-8 py-4">
+                                        <span class="px-2 py-1 bg-orange-100 text-orange-700 text-[10px] font-bold rounded">PENDING</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest mb-4">Content Type Distribution</h3>
+                        <p class="text-xs text-gray-400 mb-6">Tracking asset types across the repository.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-3 h-3 bg-red-600 rounded-sm"></div>
+                                    <span class="text-xs font-medium text-slate-700">Video (MP4/HLS)</span>
+                                </div>
+                                <span class="text-xs font-bold text-slate-400">42%</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-3 h-3 bg-blue-500 rounded-sm"></div>
+                                    <span class="text-xs font-medium text-slate-700">SCORM Packages</span>
+                                </div>
+                                <span class="text-xs font-bold text-slate-400">35%</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-3 h-3 bg-emerald-500 rounded-sm"></div>
+                                    <span class="text-xs font-medium text-slate-700">PDF / Documents</span>
+                                </div>
+                                <span class="text-xs font-bold text-slate-400">23%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Global System Load</p>
+                        <div class="flex gap-1 h-8 items-end">
+                            <div class="w-full bg-slate-200 h-2/3 rounded-sm"></div>
+                            <div class="w-full bg-slate-200 h-1/2 rounded-sm"></div>
+                            <div class="w-full bg-slate-200 h-3/4 rounded-sm"></div>
+                            <div class="w-full bg-lincoln-red h-full rounded-sm"></div>
+                            <div class="w-full bg-slate-200 h-1/3 rounded-sm"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

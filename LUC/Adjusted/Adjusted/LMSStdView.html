@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning | Human Anatomy II</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto Condensed', sans-serif; }
+        .bg-lincoln-red { background-color: #C1272D; }
+        .text-lincoln-red { color: #C1272D; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 10px; }
+        .video-container { aspect-ratio: 16 / 9; background-color: #000; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 h-16 flex-shrink-0 z-50 px-6 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+            <button class="p-2 hover:bg-gray-100 rounded-full transition text-gray-500">
+                <i data-lucide="arrow-left" class="w-5 h-5"></i>
+            </button>
+            <div class="border-l pl-4">
+                <h1 class="text-sm font-bold text-slate-800 tracking-tight">Human Anatomy II: The Cardiovascular System</h1>
+                <p class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">MED 204 • Unit 4.2</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <div class="hidden md:flex items-center gap-3">
+                <span class="text-[10px] font-bold text-gray-400 uppercase">Course Progress</span>
+                <div class="w-32 h-2 bg-gray-100 rounded-full overflow-hidden border border-gray-200">
+                    <div class="bg-emerald-500 h-full" style="width: 65%"></div>
+                </div>
+                <span class="text-xs font-bold text-slate-700">65%</span>
+            </div>
+            <button class="bg-slate-800 text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 hover:bg-slate-900 transition shadow-lg shadow-slate-200">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Ask Lecturer
+            </button>
+        </div>
+    </header>
+
+    <div class="flex flex-1 overflow-hidden">
+        
+        <main class="flex-1 overflow-y-auto custom-scrollbar bg-white">
+            <div class="video-container relative group">
+                <div class="absolute inset-0 flex items-center justify-center bg-slate-900 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=1200" alt="Lecture Thumbnail" class="w-full h-full object-cover opacity-40 blur-sm">
+                    <button class="relative z-10 w-20 h-20 bg-lincoln-red rounded-full flex items-center justify-center text-white shadow-2xl hover:scale-110 transition group-hover:bg-red-700">
+                        <i data-lucide="play" class="w-8 h-8 fill-current"></i>
+                    </button>
+                </div>
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent flex items-center justify-between opacity-0 group-hover:opacity-100 transition">
+                    <div class="flex items-center gap-4 text-white">
+                        <i data-lucide="pause" class="w-4 h-4 cursor-pointer"></i>
+                        <i data-lucide="skip-forward" class="w-4 h-4 cursor-pointer"></i>
+                        <span class="text-xs font-mono">12:45 / 45:00</span>
+                    </div>
+                    <div class="flex items-center gap-4 text-white">
+                        <i data-lucide="settings" class="w-4 h-4 cursor-pointer"></i>
+                        <i data-lucide="maximize" class="w-4 h-4 cursor-pointer"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-8 max-w-4xl mx-auto">
+                <div class="flex gap-4 mb-8">
+                    <button class="px-4 py-2 border-b-2 border-lincoln-red text-lincoln-red text-sm font-bold uppercase tracking-widest">Overview</button>
+                    <button class="px-4 py-2 text-gray-400 text-sm font-bold uppercase tracking-widest hover:text-slate-600 transition">Resources</button>
+                    <button class="px-4 py-2 text-gray-400 text-sm font-bold uppercase tracking-widest hover:text-slate-600 transition">Notes</button>
+                </div>
+
+                <article class="prose prose-slate max-w-none">
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">About this Lesson</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        In this session, we dive deep into the micro-anatomy of the heart, focusing on the myocardium and the electrical conduction system. This is a critical foundation for your upcoming Clinical Cardiology module in Year 3.
+                    </p>
+                    
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl mb-8">
+                        <div class="flex gap-3">
+                            <i data-lucide="info" class="text-blue-500 w-5 h-5"></i>
+                            <div>
+                                <p class="text-xs font-bold text-blue-900 uppercase">Key Learning Outcome</p>
+                                <p class="text-sm text-blue-800">Identify the differences between atrial and ventricular myocytes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-100 rounded-2xl p-6 flex items-center justify-between bg-slate-50">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center text-lincoln-red">
+                                <i data-lucide="file-text" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-sm font-bold text-slate-800">Lecture Handouts (PDF)</h5>
+                                <p class="text-[10px] text-gray-400 font-bold uppercase">2.4 MB • Updated Today</p>
+                            </div>
+                        </div>
+                        <button class="p-2 hover:bg-gray-200 rounded-lg transition">
+                            <i data-lucide="download" class="w-5 h-5 text-gray-500"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <aside class="w-80 bg-white border-l border-gray-200 flex flex-col hidden lg:flex">
+            <div class="p-6 border-b border-gray-50">
+                <h4 class="text-xs font-bold text-slate-800 uppercase tracking-widest">Course Curriculum</h4>
+            </div>
+            
+            <div class="flex-1 overflow-y-auto custom-scrollbar">
+                <div class="border-b border-gray-50">
+                    <div class="px-6 py-4 bg-slate-50 flex items-center justify-between cursor-pointer">
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-tighter">Unit 1: The Circulatory System</span>
+                        <i data-lucide="chevron-down" class="w-3 h-3 text-slate-400"></i>
+                    </div>
+                    <div class="py-2">
+                        <div class="px-6 py-3 flex items-center gap-3 hover:bg-slate-50 cursor-pointer">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i>
+                            <span class="text-xs text-gray-600">1.1 Introduction to Blood Vessels</span>
+                        </div>
+                        <div class="px-6 py-3 flex items-center gap-3 hover:bg-slate-50 cursor-pointer">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i>
+                            <span class="text-xs text-gray-600">1.2 Arterial Structure</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-b border-gray-50">
+                    <div class="px-6 py-4 bg-white flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-lincoln-red uppercase tracking-tighter">Unit 2: Cardiac Micro-Anatomy</span>
+                        <i data-lucide="chevron-up" class="w-3 h-3 text-lincoln-red"></i>
+                    </div>
+                    <div class="bg-red-50/30">
+                        <div class="px-6 py-3 flex items-center gap-3 bg-white border-l-4 border-lincoln-red">
+                            <i data-lucide="play-circle" class="w-4 h-4 text-lincoln-red"></i>
+                            <span class="text-xs font-bold text-slate-800">2.1 The Myocardium</span>
+                        </div>
+                        <div class="px-6 py-3 flex items-center gap-3 hover:bg-slate-50 cursor-pointer">
+                            <i data-lucide="circle" class="w-4 h-4 text-gray-300"></i>
+                            <span class="text-xs text-gray-600">2.2 Purkinje Fibers</span>
+                        </div>
+                        <div class="px-6 py-3 flex items-center gap-3 hover:bg-slate-50 cursor-pointer">
+                            <i data-lucide="help-circle" class="w-4 h-4 text-gray-300"></i>
+                            <span class="text-xs text-gray-600">Unit Quiz: Cardiac Anatomy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 bg-slate-900 text-white">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Your Streak</span>
+                    <span class="text-xs font-bold text-yellow-400">🔥 5 Days</span>
+                </div>
+                <button class="w-full bg-white/10 hover:bg-white/20 text-white py-2 rounded-lg text-xs font-bold transition">
+                    View Discussion Forum
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

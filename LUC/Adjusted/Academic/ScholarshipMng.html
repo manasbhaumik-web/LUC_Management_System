@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | Scholarship Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .hover-lincoln-red:hover {
+            background-color: #A31F24;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+                    <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                        ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Student
+                            Management System</span></span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div
+                    class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search scholars, applications..."
+                        class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="bell" class="w-5 h-5"></i>
+                        <span
+                            class="absolute top-2 right-2 w-2 h-2 bg-yellow-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">Dr. Sarah Jenkins</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">Super Admin</p>
+                        </div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">
+                            SJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+            <nav class="flex items-center gap-1 h-full">
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[12px] uppercase tracking-tight transition-all">
+                        <i data-lucide="award" class="w-4 h-4"></i> Scholarship Hub
+                    </button>
+                </div>
+            </nav>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+                <button
+                    class="bg-lincoln-red text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 shadow-lg shadow-red-100 hover:bg-[#A31F24] transition-all shrink-0">
+                    <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> New Scholarship
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 tracking-tight">Scholarship Management</h2>
+                <p class="text-gray-500 text-sm italic">Managing merit-based financial aid and external sponsorships</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div
+                    class="bg-white p-5 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                    <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-4"><i
+                            data-lucide="users" class="w-5 h-5"></i></div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Total Scholars</p>
+                    <h3 class="text-2xl font-bold text-slate-800">1,240</h3>
+                    <p class="text-green-500 text-xs mt-1 font-bold">8.5% of student body</p>
+                </div>
+                <div
+                    class="bg-white p-5 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                    <div
+                        class="w-10 h-10 bg-purple-50 text-purple-600 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="banknote" class="w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Total Disbursed</p>
+                    <h3 class="text-2xl font-bold text-slate-800">RM 3.4M</h3>
+                    <p class="text-gray-400 text-xs mt-1 font-medium">Academic Year 2026</p>
+                </div>
+                <div
+                    class="bg-white p-5 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                    <div
+                        class="w-10 h-10 bg-orange-50 text-orange-600 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="file-clock" class="w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Pending Apps</p>
+                    <h3 class="text-2xl font-bold text-slate-800">45</h3>
+                    <p class="text-amber-600 text-xs mt-1 font-bold">Review required</p>
+                </div>
+                <div
+                    class="bg-white p-5 rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] transition-all duration-300">
+                    <div
+                        class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="globe" class="w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Active Programs</p>
+                    <h3 class="text-2xl font-bold text-slate-800">12</h3>
+                    <p class="text-emerald-500 text-xs mt-1 font-bold">Internal & External</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-white rounded-2xl border border-gray-100 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
+                <div class="p-6 border-b border-gray-50 flex justify-between items-center bg-gray-50/30">
+                    <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest">Active Scholarship Programs
+                    </h3>
+                    <button class="text-lincoln-red text-xs font-bold hover:underline">Manage All</button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead
+                            class="bg-gray-50/50 text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                            <tr>
+                                <th class="px-8 py-5">Program Name</th>
+                                <th class="px-8 py-5">Eligibility</th>
+                                <th class="px-8 py-5">Amount (MYR)</th>
+                                <th class="px-8 py-5">Awardees</th>
+                                <th class="px-8 py-5 text-right">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-50 text-sm">
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">Merit Excellence Scholarship</p>
+                                    <p class="text-[10px] text-gray-400">Lincoln University (Internal)</p>
+                                </td>
+                                <td class="px-8 py-4 text-slate-600">GPA > 3.75</td>
+                                <td class="px-8 py-4 font-bold text-slate-700">100% Tuition Waiver</td>
+                                <td class="px-8 py-4">124</td>
+                                <td class="px-8 py-4 text-right">
+                                    <span
+                                        class="px-3 py-1 bg-emerald-100 text-emerald-700 text-[10px] font-bold rounded-full uppercase border border-emerald-200">Open</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">Foundation Pioneer Award</p>
+                                    <p class="text-[10px] text-gray-400">First Year Students</p>
+                                </td>
+                                <td class="px-8 py-4 text-slate-600">New Enrollment</td>
+                                <td class="px-8 py-4 font-bold text-slate-700">RM 5,000 / Year</td>
+                                <td class="px-8 py-4">420</td>
+                                <td class="px-8 py-4 text-right">
+                                    <span
+                                        class="px-3 py-1 bg-emerald-100 text-emerald-700 text-[10px] font-bold rounded-full uppercase border border-emerald-200">Open</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">PETRONAS Corporate Sponsorship</p>
+                                    <p class="text-[10px] text-gray-400">External Entity</p>
+                                </td>
+                                <td class="px-8 py-4 text-slate-600">Engineering Faculty</td>
+                                <td class="px-8 py-4 font-bold text-slate-700">Full Sponsorship</td>
+                                <td class="px-8 py-4">65</td>
+                                <td class="px-8 py-4 text-right">
+                                    <span
+                                        class="px-3 py-1 bg-gray-100 text-gray-500 text-[10px] font-bold rounded-full uppercase border border-gray-200">Closed</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

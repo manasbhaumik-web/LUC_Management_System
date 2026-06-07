@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln UC | Academic Administration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto Condensed', sans-serif; }
+        .bg-lincoln-red { background-color: #ff0100; }
+        .text-lincoln-red { color: #ff0100; }
+        .hover-lincoln-red:hover { background-color: #A31F24; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-white border-b border-gray-200 flex-shrink-0 z-50">
+        <div class="px-8 h-20 flex items-center justify-between bg-lincoln-red">
+            <div class="flex items-center gap-4">
+                <div class="h-14">
+                    <img src="images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+                </div>
+                <div class="hidden lg:block border-l border-white/60 pl-4">
+					<span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Management System</span></span>
+                    
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search records, IDs, or staff..." class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+                
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <button class="p-2 text-white/80 hover:text-white relative transition">
+                        <i data-lucide="bell" class="w-5 h-5"></i>
+                        <span class="absolute top-2 right-2 w-2 h-2 bg-yellow-400 rounded-full border-2 border-lincoln-red"></span>
+                    </button>
+                    <div class="flex items-center gap-3 pl-2 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-semibold text-white group-hover:underline">Dr. Sarah Jenkins</p>
+                            <p class="text-[9px] text-white/70 uppercase font-bold tracking-wider">Super Admin</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-white/50 flex items-center justify-center text-white text-xs font-bold border border-white/30 group-hover:bg-white/30 transition">SJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="px-8 h-12 flex items-center justify-between shadow-sm bg-white">
+           <nav class="flex items-center gap-1 h-full">
+    <div class="relative group h-full">
+        <button class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-sm bg-red-50/30 transition-all">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i> Academics
+            <i data-lucide="chevron-down" class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+        </button>
+        <div class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+            <div class="px-4 pb-2 mb-1 border-b border-gray-50">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Institutional Oversight</p>
+            </div>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-blue-50 text-blue-600 rounded-lg group-hover/item:bg-blue-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Department Overview</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Graduation rates & student counts</p>
+                </div>
+            </a>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-orange-50 text-orange-600 rounded-lg group-hover/item:bg-orange-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="briefcase" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Faculty Performance</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">KPIs & school budget status</p>
+                </div>
+            </a>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-emerald-50 text-emerald-600 rounded-lg group-hover/item:bg-emerald-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="check-check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Graduation Audit</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Eligibility & CGPA tracking</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="relative group h-full">
+        <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition-all text-sm font-medium">
+            <i data-lucide="book-open" class="w-4 h-4"></i> Curriculum
+            <i data-lucide="chevron-down" class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+        </button>
+        <div class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+            <div class="px-4 pb-2 mb-1 border-b border-gray-50">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Academic Architecture</p>
+            </div>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-purple-50 text-purple-600 rounded-lg group-hover/item:bg-purple-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="component" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Program Management</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Degree structure & design</p>
+                </div>
+            </a>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-indigo-50 text-indigo-600 rounded-lg group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="list-checks" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Module Catalog</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Credit hours & descriptions</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="relative group h-full">
+        <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition-all text-sm font-medium">
+            <i data-lucide="users" class="w-4 h-4"></i> Faculty & Staff
+            <i data-lucide="chevron-down" class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+        </button>
+        <div class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+            <div class="px-4 pb-2 mb-1 border-b border-gray-50">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Human Capital</p>
+            </div>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-sky-50 text-sky-600 rounded-lg group-hover/item:bg-sky-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="user-cog" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Leadership Directory</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Deans & Department Heads</p>
+                </div>
+            </a>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-rose-50 text-rose-600 rounded-lg group-hover/item:bg-rose-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="timer" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Workload Management</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Teaching & research hours</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="relative group h-full">
+        <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-gray-500 hover:text-slate-800 transition-all text-sm font-medium">
+            <i data-lucide="shield-check" class="w-4 h-4"></i> Compliance
+            <i data-lucide="chevron-down" class="w-3 h-3 opacity-40 group-hover:rotate-180 transition-transform duration-300"></i>
+        </button>
+        <div class="absolute left-0 top-full w-72 bg-white border border-gray-200 shadow-2xl rounded-b-2xl py-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[100]">
+            <div class="px-4 pb-2 mb-1 border-b border-gray-50">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Quality Assurance</p>
+            </div>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-red-50 text-red-600 rounded-lg group-hover/item:bg-red-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="file-badge" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">MQA Reports</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Accreditation documentation</p>
+                </div>
+            </a>
+            <a href="#" class="flex items-start gap-3 px-4 py-3 hover:bg-slate-50 transition-all group/item">
+                <div class="p-2 bg-amber-50 text-amber-600 rounded-lg group-hover/item:bg-amber-600 group-hover/item:text-white transition-colors">
+                    <i data-lucide="search-check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-slate-800">Self-Review Portals</p>
+                    <p class="text-[11px] text-gray-400 leading-tight">Audit readiness & internal QA</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</nav>
+            <button class="bg-slate-800 text-white px-4 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2 hover:bg-slate-900 transition">
+                <i data-lucide="file-plus" class="w-3.5 h-3.5"></i> New Program
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-8">
+            
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800 tracking-tight">Academic Department Overview</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-widest">Education / Quality Assurance</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-xs font-bold text-slate-600 hover:bg-gray-50 transition shadow-sm flex items-center gap-2">
+                        <i data-lucide="clipboard-list" class="w-4 h-4"></i> MQA Compliance Report
+                    </button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Total Active Programs</p>
+                    <h3 class="text-2xl font-bold text-slate-800">54</h3>
+                    <p class="text-emerald-500 text-xs mt-2 font-bold flex items-center gap-1">
+                        <i data-lucide="shield-check" class="w-3 h-3"></i> 100% Accredited
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Average CGPA</p>
+                    <h3 class="text-2xl font-bold text-slate-800">3.24</h3>
+                    <p class="text-gray-400 text-xs mt-2">Target: 3.00</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Faculty Workload</p>
+                    <h3 class="text-2xl font-bold text-orange-600">82%</h3>
+                    <p class="text-gray-400 text-xs mt-2">Avg. 14 Credit Hours/Week</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Research Grants</p>
+                    <h3 class="text-2xl font-bold text-emerald-600">RM 1.2M</h3>
+                    <p class="text-gray-400 text-xs mt-2">Current Fiscal Year</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                <div class="p-6 px-8 border-b border-gray-50 flex justify-between items-center">
+                    <h3 class="text-sm font-bold text-slate-800 uppercase tracking-widest">Faculty Performance Analytics</h3>
+                    <div class="flex gap-4 items-center">
+                        <span class="text-[10px] text-gray-400 font-bold">SORT BY: ENROLLMENT</span>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50/50 text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                            <tr>
+                                <th class="px-8 py-5">Faculty / School</th>
+                                <th class="px-8 py-5">Dean / Head</th>
+                                <th class="px-8 py-5">Student Count</th>
+                                <th class="px-8 py-5">Graduation Rate</th>
+                                <th class="px-8 py-5">Budget Status</th>
+                                <th class="px-8 py-5 text-right">Details</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-50 text-sm">
+                            <tr class="hover:bg-gray-50/30 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">Faculty of Medicine</p>
+                                    <p class="text-[10px] text-gray-400 font-bold uppercase">Health Sciences</p>
+                                </td>
+                                <td class="px-8 py-4 text-gray-600">Prof. Dr. Ariff</td>
+                                <td class="px-8 py-4 text-gray-500 font-medium">1,240</td>
+                                <td class="px-8 py-4">
+                                    <div class="w-full h-1.5 bg-gray-100 rounded-full mt-2 overflow-hidden">
+                                        <div class="bg-emerald-500 h-full" style="width: 92%"></div>
+                                    </div>
+                                    <p class="text-[10px] font-bold text-emerald-600 mt-1">92%</p>
+                                </td>
+                                <td class="px-8 py-4">
+                                    <span class="px-2.5 py-1 bg-emerald-100 text-emerald-700 text-[10px] font-bold rounded-full uppercase">RM 450k Surplus</span>
+                                </td>
+                                <td class="px-8 py-4 text-right">
+                                    <button class="text-gray-400 hover:text-slate-800 transition">
+                                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50/30 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">Faculty of Engineering</p>
+                                    <p class="text-[10px] text-gray-400 font-bold uppercase">Built Environment</p>
+                                </td>
+                                <td class="px-8 py-4 text-gray-600">Dr. Sarah Wong</td>
+                                <td class="px-8 py-4 text-gray-500 font-medium">850</td>
+                                <td class="px-8 py-4">
+                                    <div class="w-full h-1.5 bg-gray-100 rounded-full mt-2 overflow-hidden">
+                                        <div class="bg-blue-500 h-full" style="width: 78%"></div>
+                                    </div>
+                                    <p class="text-[10px] font-bold text-blue-600 mt-1">78%</p>
+                                </td>
+                                <td class="px-8 py-4">
+                                    <span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-[10px] font-bold rounded-full uppercase">On Track</span>
+                                </td>
+                                <td class="px-8 py-4 text-right">
+                                    <button class="text-gray-400 hover:text-slate-800 transition">
+                                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50/30 transition">
+                                <td class="px-8 py-4">
+                                    <p class="font-bold text-slate-800">Business School</p>
+                                    <p class="text-[10px] text-gray-400 font-bold uppercase">Humanities</p>
+                                </td>
+                                <td class="px-8 py-4 text-gray-600">Prof. Lim Teck</td>
+                                <td class="px-8 py-4 text-gray-500 font-medium">2,100</td>
+                                <td class="px-8 py-4">
+                                    <div class="w-full h-1.5 bg-gray-100 rounded-full mt-2 overflow-hidden">
+                                        <div class="bg-orange-500 h-full" style="width: 65%"></div>
+                                    </div>
+                                    <p class="text-[10px] font-bold text-orange-600 mt-1">65%</p>
+                                </td>
+                                <td class="px-8 py-4">
+                                    <span class="px-2.5 py-1 bg-red-100 text-red-700 text-[10px] font-bold rounded-full uppercase">RM 12k Over</span>
+                                </td>
+                                <td class="px-8 py-4 text-right">
+                                    <button class="text-gray-400 hover:text-slate-800 transition">
+                                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

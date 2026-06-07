@@ -1,0 +1,194 @@
+public ActionResult FPXIndirectResult(string fpx_buyerBankBranch, string fpx_buyerBankId, string fpx_buyerIban, string fpx_buyerId, string fpx_buyerName, string fpx_creditAuthCode, string fpx_creditAuthNo, string fpx_debitAuthCode, string fpx_debitAuthNo, string fpx_fpxTxnId, string fpx_fpxTxnTime, string fpx_makerName, string fpx_msgToken, string fpx_msgType, string fpx_sellerExId, string fpx_sellerExOrderNo, string fpx_sellerId, string fpx_sellerOrderNo, string fpx_sellerTxnTime, string fpx_txnAmount, string fpx_txnCurrency, string fpx_checkSum)
+		{
+
+			ViewData["mesgFromFpx"] = "";
+			ViewData["fpx_buyerBankBranch"] = fpx_buyerBankBranch;
+			ViewData["fpx_buyerBankId"] = fpx_buyerBankId;
+			ViewData["fpx_buyerIban"] = fpx_buyerIban;
+			ViewData["fpx_buyerId"] = fpx_buyerId;
+			ViewData["fpx_buyerName"] = fpx_buyerName;
+			ViewData["fpx_creditAuthCode"] = fpx_creditAuthCode;
+			ViewData["fpx_creditAuthNo"] = fpx_creditAuthNo;
+			ViewData["fpx_debitAuthCode"] = fpx_debitAuthCode;
+			ViewData["fpx_debitAuthNo"] = fpx_debitAuthNo;
+			ViewData["fpx_fpxTxnId"] = fpx_fpxTxnId;
+			ViewData["fpx_fpxTxnTime"] = fpx_fpxTxnTime;
+			ViewData["fpx_makerName"] = fpx_makerName;
+			ViewData["fpx_msgToken"] = fpx_msgToken;
+			ViewData["fpx_msgType"] = fpx_msgType;
+			ViewData["fpx_sellerExId"] = fpx_sellerExId;
+			ViewData["fpx_sellerExOrderNo"] = fpx_sellerExOrderNo;
+			ViewData["fpx_sellerId"] = fpx_sellerId;
+			ViewData["fpx_sellerOrderNo"] = fpx_sellerOrderNo;
+			ViewData["fpx_sellerTxnTime"] = fpx_sellerTxnTime;
+			ViewData["fpx_txnAmount"] = fpx_txnAmount;
+			ViewData["fpx_txnCurrency"] = fpx_txnCurrency;
+			ViewData["fpx_checkSum"] = fpx_checkSum;
+			
+			return View();
+		}
+
+		 /// <summary>
+		///  FPX Direct Result
+		/// </summary>
+		public ActionResult FPXdirectResult(string fpx_buyerBankBranch, string fpx_buyerBankId, string fpx_buyerIban, string fpx_buyerId, string fpx_buyerName, string fpx_creditAuthCode, string fpx_creditAuthNo, string fpx_debitAuthCode, string fpx_debitAuthNo, string fpx_fpxTxnId, string fpx_fpxTxnTime, string fpx_makerName, string fpx_msgToken, string fpx_msgType, string fpx_sellerExId, string fpx_sellerExOrderNo, string fpx_sellerId, string fpx_sellerOrderNo, string fpx_sellerTxnTime, string fpx_txnAmount, string fpx_txnCurrency, string fpx_checkSum)
+		{
+
+			ViewData["mesgFromFpx"] = "";
+			ViewData["fpx_buyerBankBranch"] = fpx_buyerBankBranch;
+			ViewData["fpx_buyerBankId"] = fpx_buyerBankId;
+			ViewData["fpx_buyerIban"] = fpx_buyerIban;
+			ViewData["fpx_buyerId"] = fpx_buyerId;
+			ViewData["fpx_buyerName"] = fpx_buyerName;
+			ViewData["fpx_creditAuthCode"] = fpx_creditAuthCode;
+			ViewData["fpx_creditAuthNo"] = fpx_creditAuthNo;
+			ViewData["fpx_debitAuthCode"] = fpx_debitAuthCode;
+			ViewData["fpx_debitAuthNo"] = fpx_debitAuthNo;
+			ViewData["fpx_fpxTxnId"] = fpx_fpxTxnId;
+			ViewData["fpx_fpxTxnTime"] = fpx_fpxTxnTime;
+			ViewData["fpx_makerName"] = fpx_makerName;
+			ViewData["fpx_msgToken"] = fpx_msgToken;
+			ViewData["fpx_msgType"] = fpx_msgType;
+			ViewData["fpx_sellerExId"] = fpx_sellerExId;
+			ViewData["fpx_sellerExOrderNo"] = fpx_sellerExOrderNo;
+			ViewData["fpx_sellerId"] = fpx_sellerId;
+			ViewData["fpx_sellerOrderNo"] = fpx_sellerOrderNo;
+			ViewData["fpx_sellerTxnTime"] = fpx_sellerTxnTime;
+			ViewData["fpx_txnAmount"] = fpx_txnAmount;
+			ViewData["fpx_txnCurrency"] = fpx_txnCurrency;
+			ViewData["fpx_checkSum"] = fpx_checkSum;
+			return View();
+		}
+
+		
+		
+		/// <summary>
+		///  FPX Direct Result
+		/// </summary>
+		public void FPXResult(string fpx_buyerBankBranch, string fpx_buyerBankId, string fpx_buyerIban, string fpx_buyerId, string fpx_buyerName, string fpx_creditAuthCode, string fpx_creditAuthNo, string fpx_debitAuthCode, string fpx_debitAuthNo, string fpx_fpxTxnId, string fpx_fpxTxnTime, string fpx_makerName, string fpx_msgToken, string fpx_msgType, string fpx_sellerExId, string fpx_sellerExOrderNo, string fpx_sellerId, string fpx_sellerOrderNo, string fpx_sellerTxnTime, string fpx_txnAmount, string fpx_txnCurrency, string fpx_checkSum)
+		{
+			string WebAPIURL = "";
+			string FPXLOGDirect = string.Format("{0}", GWM.Framework.Library.AppSettingsExtension.AppSettings["FPXLOGDirect"]);
+			try
+			{
+				ViewData["mesgFromFpx"] = "";
+				ViewData["fpx_buyerBankBranch"] = fpx_buyerBankBranch;
+				ViewData["fpx_buyerBankId"] = fpx_buyerBankId;
+				ViewData["fpx_buyerIban"] = fpx_buyerIban;
+				ViewData["fpx_buyerId"] = fpx_buyerId;
+				ViewData["fpx_buyerName"] = fpx_buyerName;
+				ViewData["fpx_creditAuthCode"] = fpx_creditAuthCode;
+				ViewData["fpx_creditAuthNo"] = fpx_creditAuthNo;
+				ViewData["fpx_debitAuthCode"] = fpx_debitAuthCode;
+				ViewData["fpx_debitAuthNo"] = fpx_debitAuthNo;
+				ViewData["fpx_fpxTxnId"] = fpx_fpxTxnId;
+				ViewData["fpx_fpxTxnTime"] = fpx_fpxTxnTime;
+				ViewData["fpx_makerName"] = fpx_makerName;
+				ViewData["fpx_msgToken"] = fpx_msgToken;
+				ViewData["fpx_msgType"] = fpx_msgType;
+				ViewData["fpx_sellerExId"] = fpx_sellerExId;
+				ViewData["fpx_sellerExOrderNo"] = fpx_sellerExOrderNo;
+				ViewData["fpx_sellerId"] = fpx_sellerId;
+				ViewData["fpx_sellerOrderNo"] = fpx_sellerOrderNo;
+				ViewData["fpx_sellerTxnTime"] = fpx_sellerTxnTime;
+				ViewData["fpx_txnAmount"] = fpx_txnAmount;
+				ViewData["fpx_txnCurrency"] = fpx_txnCurrency;
+				ViewData["fpx_checkSum"] = fpx_checkSum;
+			
+				using (StreamWriter file = new StreamWriter(FPXLOGDirect, true))
+				{
+					file.WriteLine();
+					file.WriteLine(DateTime.Now + " > fpx_checkSum: " + fpx_checkSum);
+					file.WriteLine(DateTime.Now + " > fpx_msgType: " + fpx_msgType);
+					file.WriteLine(DateTime.Now + " > fpx_msgToken: " + fpx_msgToken);
+					file.WriteLine(DateTime.Now + " > fpx_sellerExId: " + fpx_sellerExId);
+					file.WriteLine(DateTime.Now + " > fpx_sellerExOrderNo: " + fpx_sellerExOrderNo);
+					file.WriteLine(DateTime.Now + " > fpx_sellerTxnTime: " + fpx_sellerTxnTime);
+					file.WriteLine(DateTime.Now + " > fpx_sellerOrderNo: " + fpx_sellerOrderNo);
+					file.WriteLine(DateTime.Now + " > fpx_txnCurrency: " + fpx_txnCurrency);
+					file.WriteLine(DateTime.Now + " > fpx_txnAmount: " + fpx_txnAmount);
+					file.WriteLine(DateTime.Now + " > fpx_buyerName: " + fpx_buyerName);
+					file.WriteLine(DateTime.Now + " > fpx_buyerBankId: " + fpx_buyerBankId);
+					file.WriteLine(DateTime.Now + " > fpx_buyerBankBranch: " + fpx_buyerBankBranch);
+					file.WriteLine(DateTime.Now + " > fpx_buyerId: " + fpx_buyerId);
+					file.WriteLine(DateTime.Now + " > fpx_makerName: " + fpx_makerName);
+					file.WriteLine(DateTime.Now + " > fpx_buyerIban: " + fpx_buyerIban);
+					file.WriteLine(DateTime.Now + " > fpx_sellerId: " + fpx_sellerId);
+					file.WriteLine(DateTime.Now + " > fpx_creditAuthCode: " + fpx_creditAuthCode);
+					file.WriteLine(DateTime.Now + " > fpx_creditAuthNo: " + fpx_creditAuthNo);
+					file.WriteLine(DateTime.Now + " > fpx_debitAuthCode: " + fpx_debitAuthCode);
+					file.WriteLine(DateTime.Now + " > fpx_debitAuthNo: " + fpx_debitAuthNo);
+					file.WriteLine(DateTime.Now + " > fpx_fpxTxnId: " + fpx_fpxTxnId);
+					file.WriteLine(DateTime.Now + " > fpx_fpxTxnTime: " + fpx_fpxTxnTime);
+				}
+
+				var data = new NameValueCollection();
+				string fpx_checkSumString = fpx_buyerBankBranch + "|" + fpx_buyerBankId + "|" + fpx_buyerIban + "|" + fpx_buyerId + "|" + fpx_buyerName + "|" + fpx_creditAuthCode + "|" + fpx_creditAuthNo + "|" + fpx_debitAuthCode + "|" + fpx_debitAuthNo + "|" + fpx_fpxTxnId + "|" + fpx_fpxTxnTime + "|" + fpx_makerName + "|" + fpx_msgToken + "|" + fpx_msgType + "|";
+				fpx_checkSumString = fpx_checkSumString + fpx_sellerExId + "|" + fpx_sellerExOrderNo + "|" + fpx_sellerId + "|" + fpx_sellerOrderNo + "|" + fpx_sellerTxnTime + "|" + fpx_txnAmount + "|" + fpx_txnCurrency;
+				data["MesgFromFpx"] = "";
+				data["UrlReferrerHost"] = "";
+				data["fpx_buyerBankBranch"] = fpx_buyerBankBranch;
+				data["fpx_buyerBankId"] = fpx_buyerBankId;
+				data["fpx_buyerIban"] = fpx_buyerIban;
+				data["fpx_buyerId"] = fpx_buyerId;
+				data["fpx_buyerName"] = fpx_buyerName;
+				data["fpx_creditAuthCode"] = fpx_creditAuthCode;
+				data["fpx_creditAuthNo"] = fpx_creditAuthNo;
+				data["fpx_debitAuthCode"] = fpx_debitAuthCode;
+				data["fpx_debitAuthNo"] = fpx_debitAuthNo;
+				data["fpx_fpxTxnId"] = fpx_fpxTxnId;
+				data["fpx_fpxTxnTime"] = fpx_fpxTxnTime;
+				data["fpx_makerName"] = fpx_makerName;
+				data["fpx_msgToken"] = fpx_msgToken;
+				data["fpx_msgType"] = fpx_msgType;
+				data["fpx_sellerExId"] = fpx_sellerExId;
+				data["fpx_sellerExOrderNo"] = fpx_sellerExOrderNo;
+				data["fpx_sellerId"] = fpx_sellerId;
+				data["fpx_sellerOrderNo"] = fpx_sellerOrderNo;
+				data["fpx_sellerTxnTime"] = fpx_sellerTxnTime;
+				data["fpx_txnAmount"] = fpx_txnAmount;
+				data["fpx_txnCurrency"] = fpx_txnCurrency;
+				data["fpx_checkSum"] = fpx_checkSum;
+				data["finalVerifiMsg"] = "";
+				data["fpx_checkSumString"] = fpx_checkSumString;
+				 WebAPIURL = string.Format("{0}", GWM.Framework.Library.AppSettingsExtension.AppSettings["WebAPIURL"]);
+
+
+				if (fpx_sellerOrderNo.Substring(fpx_sellerOrderNo.Length - 1) == "I" || fpx_sellerOrderNo.Substring(fpx_sellerOrderNo.Length - 1) == "M")
+				{
+					using (var wb = new WebClient())
+					{
+						var response = wb.UploadValues(WebAPIURL + "/api/UTOrderMgmtExtend/ProcessFPXResponseMsgReg", "POST", data);
+					}
+				}
+				else
+				{
+					using (var wb = new WebClient())
+					{
+						var response = wb.UploadValues(WebAPIURL + "/api/UTOrderMgmtExtend/ProcessFPXResponseMsg_RSP", "POST", data);
+					}
+				}
+				
+
+
+			}
+			catch (Exception ex)
+			{
+				using (StreamWriter file = new StreamWriter(FPXLOGDirect, true))
+				{
+					file.WriteLine(DateTime.Now + " > Message: " + ex.Message);
+					file.WriteLine(DateTime.Now + " > InnerException: " + ex.InnerException);
+
+
+					
+
+				}
+				
+			}
+			
+
+		}
+
+
+	}
+}

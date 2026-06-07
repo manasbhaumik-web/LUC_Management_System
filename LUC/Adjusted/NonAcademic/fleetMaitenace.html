@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Facilities & Logistics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .border-lincoln-red {
+            border-color: #ff0100;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#F1F5F9] flex flex-col h-screen overflow-hidden text-slate-700">
+
+    <header class="bg-lincoln-red text-white h-20 flex-shrink-0 flex items-center justify-between px-8 z-50">
+        <div class="flex items-center gap-4">
+            <div class="h-14">
+                <img src="../images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+            </div>
+            <div class="hidden lg:block border-l border-white/60 pl-4 leading-tight">
+                <span class="text-xl font-bold text-white tracking-tight uppercase">LUC
+                    ENTERPRISE<br><span class="text-[10px] font-normal tracking-[0.2em] opacity-80">Facilities &
+                        Logistics Division</span></span>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <div
+                class="flex items-center gap-2 bg-black/10 px-4 py-2 rounded-lg border border-white/10 text-xs font-bold uppercase tracking-widest">
+                <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>
+                System Live: HQ Cluster
+            </div>
+            <div
+                class="w-10 h-10 rounded-full bg-slate-900 border-2 border-white/20 flex items-center justify-center font-bold text-xs cursor-pointer">
+                AD
+            </div>
+        </div>
+    </header>
+
+    <nav
+        class="bg-white border-b border-slate-200 h-14 flex-shrink-0 flex items-center justify-between px-8 shadow-sm relative z-[100]">
+        <div class="flex items-center gap-2 h-full">
+
+            <div class="flex items-center gap-2 h-full">
+
+
+
+                <div class="relative group h-full">
+                    <button
+                        class="flex items-center gap-2 px-6 h-full border-b-2 border-lincoln-red text-lincoln-red transition-all text-[12px] font-bold uppercase tracking-tight">
+                        <i data-lucide="truck" class="w-4 h-4 text-lincoln-red"></i> Transport Command
+                        <i data-lucide="chevron-down" class="w-3 h-3 transition-transform group-hover:rotate-180"></i>
+                    </button>
+
+                    <div
+                        class="absolute left-0 top-full w-[64rem] bg-white border border-slate-200 shadow-[0_25px_50px_-12px_rgba(0,0,0,0.2)] rounded-2xl mt-1 opacity-0 invisible translate-y-4 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 overflow-hidden">
+
+                        <div class="bg-slate-900 px-8 py-3 flex justify-between items-center">
+                            <div class="flex gap-6">
+                                <div
+                                    class="flex items-center gap-2 text-[10px] font-bold text-emerald-400 uppercase tracking-widest">
+                                    <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></span>
+                                    Shuttles: 18 Active
+                                </div>
+                                <div
+                                    class="flex items-center gap-2 text-[10px] font-bold text-amber-400 uppercase tracking-widest">
+                                    <i data-lucide="wrench" class="w-3 h-3"></i>
+                                    Workshop: 4 Pending
+                                </div>
+                            </div>
+                            <a href="#"
+                                class="text-[10px] font-bold text-slate-400 hover:text-white uppercase tracking-widest transition">System
+                                Analytics &rsaquo;</a>
+                        </div>
+
+                        <div class="grid grid-cols-3 divide-x divide-slate-100">
+
+                            <div class="p-6 bg-slate-50/50">
+                                <div class="flex items-center gap-2 mb-6">
+                                    <div
+                                        class="w-8 h-8 bg-slate-900 rounded-lg flex items-center justify-center text-white">
+                                        <i data-lucide="box" class="w-4 h-4"></i>
+                                    </div>
+                                    <h4 class="text-xs font-black text-slate-800 uppercase tracking-widest">Fleet
+                                        Operations</h4>
+                                </div>
+                                <ul class="space-y-1">
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-white hover:shadow-sm border border-transparent hover:border-slate-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Vehicle
+                                                Inventory</span>
+                                            <span class="text-[10px] text-slate-400">Registry, VIN & Asset IDs</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-white hover:shadow-sm border border-transparent hover:border-slate-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Maintenance
+                                                & Workshop</span>
+                                            <span class="text-[10px] text-slate-400">Schedules & Work Orders</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-white hover:shadow-sm border border-transparent hover:border-slate-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Compliance
+                                                & Licensing</span>
+                                            <span class="text-[10px] text-slate-400">Tax, Permits & Insurance</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-white hover:shadow-sm border border-transparent hover:border-slate-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Fuel
+                                                & Energy Tracking</span>
+                                            <span class="text-[10px] text-slate-400">Fuel Cards & EV Charging</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="p-6">
+                                <div class="flex items-center gap-2 mb-6">
+                                    <div
+                                        class="w-8 h-8 bg-amber-500 rounded-lg flex items-center justify-center text-white">
+                                        <i data-lucide="map-pinned" class="w-4 h-4"></i>
+                                    </div>
+                                    <h4 class="text-xs font-black text-slate-800 uppercase tracking-widest">Transit &
+                                        Booking</h4>
+                                </div>
+                                <ul class="space-y-1">
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-amber-700">Campus
+                                                Transit</span>
+                                            <span class="text-[10px] text-slate-400">Routes, Dispatch & Ridership</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-amber-700">Motor
+                                                Pool & Reservation</span>
+                                            <span class="text-[10px] text-slate-400">Staff Requests & Trip Logs</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-amber-700">Driver
+                                                Hub</span>
+                                            <span class="text-[10px] text-slate-400">Shifts, Performance &
+                                                Licensing</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-amber-700">Internal
+                                                Chargebacks</span>
+                                            <span class="text-[10px] text-slate-400">Dept. Billing & Cost
+                                                Allocation</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="p-6">
+                                <div class="flex items-center gap-2 mb-6">
+                                    <div
+                                        class="w-8 h-8 bg-lincoln-red rounded-lg flex items-center justify-center text-white">
+                                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                    </div>
+                                    <h4 class="text-xs font-black text-slate-800 uppercase tracking-widest">Parking &
+                                        Safety</h4>
+                                </div>
+                                <ul class="space-y-1">
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-red-50 border border-transparent hover:border-red-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Parking
+                                                Management</span>
+                                            <span class="text-[10px] text-slate-400">Permits, Lots & Enforcement</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-red-50 border border-transparent hover:border-red-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Sustainability
+                                                Dashboard</span>
+                                            <span class="text-[10px] text-slate-400">Carbon Footprint & EV
+                                                Transition</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-red-50 border border-transparent hover:border-red-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Safety
+                                                & Risk Hub</span>
+                                            <span class="text-[10px] text-slate-400">Incidents, Claims &
+                                                Scorecards</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#"
+                                            class="flex flex-col p-3 rounded-xl hover:bg-red-50 border border-transparent hover:border-red-100 transition group/sub">
+                                            <span
+                                                class="text-xs font-bold text-slate-700 group-hover/sub:text-lincoln-red">Financial
+                                                Analytics</span>
+                                            <span class="text-[10px] text-slate-400">Budgets & Cost Trends</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="bg-slate-50 p-4 border-t border-slate-100 flex justify-center gap-8">
+                            <button
+                                class="flex items-center gap-2 text-[10px] font-black text-slate-400 hover:text-lincoln-red uppercase tracking-widest transition">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Generate Quarterly Audit
+                            </button>
+                            <button
+                                class="flex items-center gap-2 text-[10px] font-black text-slate-400 hover:text-lincoln-red uppercase tracking-widest transition">
+                                <i data-lucide="help-circle" class="w-3.5 h-3.5"></i> Admin Support
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="ml-auto flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-4 border-r border-slate-100 pr-6">
+                    <a href="../LUCMngsys.html"
+                        class="flex items-center gap-2 text-slate-500 hover:text-lincoln-red transition-colors text-[13px] font-bold uppercase tracking-tight">
+                        <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> Main Dashboard
+                    </a>
+                </div>
+            </div>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto p-8 custom-scrollbar">
+        <div class="max-w-7xl mx-auto space-y-6 pb-20">
+
+            <div class="flex justify-between items-center bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <div>
+                    <h2 class="text-2xl font-black text-slate-800 tracking-tighter uppercase italic">Workshop Control
+                    </h2>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Fleet Health &
+                        Preventive Maintenance</p>
+                </div>
+                <div class="flex gap-4">
+                    <div class="text-right px-6 border-r border-slate-100">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">Avg. Repair Time</p>
+                        <p class="text-lg font-black text-slate-800">4.2 Hours</p>
+                    </div>
+                    <button
+                        class="bg-lincoln-red text-white px-6 py-2 rounded-xl text-[11px] font-bold uppercase tracking-widest hover:bg-red-700 transition shadow-lg shadow-red-100">
+                        Log New Work Order
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                        <div
+                            class="px-6 py-4 border-b border-slate-100 flex justify-between items-center bg-slate-50/50">
+                            <h3
+                                class="text-[11px] font-black text-slate-800 uppercase tracking-widest flex items-center gap-2">
+                                <i data-lucide="clock" class="w-4 h-4 text-amber-500"></i> Active Repair Queue
+                            </h3>
+                            <span
+                                class="px-2 py-0.5 bg-slate-200 text-[9px] font-black rounded text-slate-600 uppercase">4
+                                Vehicles Grounded</span>
+                        </div>
+
+                        <div class="divide-y divide-slate-100">
+                            <div class="p-6 flex items-center justify-between hover:bg-slate-50 transition">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-black text-sm">
+                                        V-08</div>
+                                    <div>
+                                        <h4 class="text-sm font-bold text-slate-800 uppercase">Brake System Overhaul
+                                        </h4>
+                                        <p class="text-[10px] text-slate-500 mt-0.5">Assigned to: <span
+                                                class="font-bold">H. Miller</span> • Started: 08:30 AM</p>
+                                        <div class="flex gap-2 mt-2">
+                                            <span
+                                                class="px-2 py-0.5 bg-red-100 text-red-600 text-[8px] font-black rounded uppercase">Critical</span>
+                                            <span
+                                                class="px-2 py-0.5 bg-slate-100 text-slate-500 text-[8px] font-black rounded uppercase italic">Waiting
+                                                for Parts</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="w-32">
+                                    <div
+                                        class="flex justify-between text-[9px] font-bold text-slate-400 mb-1 uppercase">
+                                        <span>Progress</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="bg-lincoln-red h-full w-[65%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-6 flex items-center justify-between hover:bg-slate-50 transition">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-black text-sm">
+                                        V-22</div>
+                                    <div>
+                                        <h4 class="text-sm font-bold text-slate-800 uppercase">A/C Compressor
+                                            Replacement</h4>
+                                        <p class="text-[10px] text-slate-500 mt-0.5">Assigned to: <span
+                                                class="font-bold">P. Saro</span> • Started: 10:15 AM</p>
+                                        <div class="flex gap-2 mt-2">
+                                            <span
+                                                class="px-2 py-0.5 bg-blue-100 text-blue-600 text-[8px] font-black rounded uppercase">Preventive</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="w-32">
+                                    <div
+                                        class="flex justify-between text-[9px] font-bold text-slate-400 mb-1 uppercase">
+                                        <span>Progress</span>
+                                        <span>20%</span>
+                                    </div>
+                                    <div class="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+                                        <div class="bg-blue-500 h-full w-[20%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                        <h3 class="text-[11px] font-black text-slate-800 uppercase tracking-widest mb-6">Upcoming
+                            Scheduled Inspections</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                                <p class="text-[9px] font-bold text-slate-400 uppercase">In 2 Days</p>
+                                <h5 class="text-xs font-black text-slate-800 mt-1 uppercase">Bus V-14</h5>
+                                <p class="text-[10px] text-slate-500">PUSPAKOM Safety Audit</p>
+                            </div>
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                                <p class="text-[9px] font-bold text-slate-400 uppercase">In 5 Days</p>
+                                <h5 class="text-xs font-black text-slate-800 mt-1 uppercase">Van V-03</h5>
+                                <p class="text-[10px] text-slate-500">Full Engine Diagnostic</p>
+                            </div>
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50/50">
+                                <p class="text-[9px] font-bold text-slate-400 uppercase">In 6 Days</p>
+                                <h5 class="text-xs font-black text-slate-800 mt-1 uppercase">Fleet 4x4</h5>
+                                <p class="text-[10px] text-slate-500">Tire Rotation & Balance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-xl relative overflow-hidden">
+                        <i data-lucide="package" class="absolute -bottom-4 -right-4 w-24 h-24 text-white/5"></i>
+                        <h4 class="text-[11px] font-black text-amber-500 uppercase tracking-widest mb-4">Inventory Alert
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-slate-300">Oil Filters (Universal)</span>
+                                <span class="text-xs font-black text-red-400">2 Left</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-slate-300">Brake Pads (Bus Series)</span>
+                                <span class="text-xs font-black text-red-400">Out of Stock</span>
+                            </div>
+                            <button
+                                class="w-full py-2.5 bg-white/10 hover:bg-white/20 rounded-xl text-[10px] font-black uppercase tracking-widest transition border border-white/10">
+                                Restock Inventory
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+                        <h4 class="text-[11px] font-black text-slate-800 uppercase tracking-widest mb-4">Workshop Staff
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-500 text-xs">
+                                    HM</div>
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center">
+                                        <p class="text-xs font-bold text-slate-800">H. Miller</p>
+                                        <span class="text-[9px] font-bold text-red-500 uppercase">Busy</span>
+                                    </div>
+                                    <div class="h-1 w-full bg-slate-100 rounded-full mt-1">
+                                        <div class="bg-red-500 h-full w-[90%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center font-bold text-slate-500 text-xs">
+                                    PS</div>
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-center">
+                                        <p class="text-xs font-bold text-slate-800">P. Saro</p>
+                                        <span class="text-[9px] font-bold text-emerald-500 uppercase">Available</span>
+                                    </div>
+                                    <div class="h-1 w-full bg-slate-100 rounded-full mt-1">
+                                        <div class="bg-emerald-500 h-full w-[30%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

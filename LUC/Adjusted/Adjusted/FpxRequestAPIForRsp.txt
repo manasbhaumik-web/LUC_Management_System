@@ -1,0 +1,163 @@
+[HttpPost]
+		[Route("GenerateFPXRequestMsg_RSP")]
+		public HttpResponseMessage GenerateFPXRequestMsg_RSP(FormDataCollection form)
+		{
+			FPXLibary.Controller c = new FPXLibary.Controller();
+			if (form == null)
+			{
+				return new HttpResponseMessage() { StatusCode = HttpStatusCode.BadRequest };
+			}
+			#region " Declare variables "
+			ResultAjax result = new ResultAjax();
+			string strServicePort = null;
+			string strIpAddr = null;
+			string strFPXSellerID = null;
+			string strFPXEnv = "";
+			System.Nullable<int> istrGWMUserID = null;
+			System.Nullable<short> istrRoleID = null;
+			bool isOpen = false;
+			int iintPortfolioOrderID = 0;
+			decimal? decTotalAmount = 0;
+			string strTxnDateTime = "";
+			string strSellerExId = null;
+			String FPXMsgType = "";
+			string FPXBuyerIban_ApplicationType = "";
+			string FPXBuyerIban_PhoneNumber = "";
+			string FPXBuyerIban_MaximumFrequency = "";
+			string FPXBuyerIban_FrequencyMode = "";
+			string FPXBuyerIban_EffectiveDate = "";
+			string FPXBuyerIban_ExpiryDate = "";
+			string FPXSellerOrderNo = "";
+			string checksum = "";
+			string fpx_msgType1 = "";
+			string fpx_sellerOrderNo1 = "";
+			string fpx_buyerId1 = "";
+			string fpx_buyerName1 = "";
+			string fpx_makerName1 = "";
+			string fpx_buyerIban1 = "";
+			string fpx_productDesc1 = "";
+			string FPXbuyerAccNo = "";
+			#endregion
+			#region "Retrive data from Session "
+			istrGWMUserID = Session_UserID;
+			istrRoleID = Session_UserRole;
+			#endregion
+			#region "Retrive data from form "
+			iintPortfolioOrderID = TypeConverter.ToInt(form["PortfolioOrderID"], 0);
+			decTotalAmount = TypeConverter.ToDecimal(form["TotalAmount"], 0);
+			strTxnDateTime =  TypeConverter.ToString(form["TxnDateTime"], "");
+			string strFPXBankID = TypeConverter.ToString(form["FPXBuyerBank"], "");
+			string strFPXEmail = TypeConverter.ToString(form["FPXEmailnotification"], "");
+			FPXMsgType = TypeConverter.ToString(form["FPXMsgType"], "");
+			FPXBuyerIban_ApplicationType = TypeConverter.ToString(form["FPXBuyerIban_ApplicationType"], "");
+			FPXBuyerIban_PhoneNumber = TypeConverter.ToString(form["FPXBuyerIban_PhoneNumber"], "");
+			FPXBuyerIban_MaximumFrequency = TypeConverter.ToString(form["FPXBuyerIban_MaximumFrequency"], "");
+			FPXBuyerIban_FrequencyMode = TypeConverter.ToString(form["FPXBuyerIban_FrequencyMode"], "");
+			FPXBuyerIban_EffectiveDate = TypeConverter.ToString(form["FPXBuyerIban_EffectiveDate"], "");
+			FPXBuyerIban_ExpiryDate = TypeConverter.ToString(form["FPXBuyerIban_ExpiryDate"], "");
+			FPXSellerOrderNo = TypeConverter.ToString(form["SellerOrderNo"], "");
+			FPXbuyerAccNo = TypeConverter.ToString(form["buyerAccNo"], "");
+			#endregion
+			var GetPersonDetails = m_UTOrderMgmtService.USP_RSP_GetPersonDetails(istrGWMUserID);
+			string IdentificationNo = GetPersonDetails[0].IdentificationNo;
+			System.Collections.Specialized.NameValueCollection fpxSetting = new System.Collections.Specialized.NameValueCollection();
+			fpxSetting = System.Web.Configuration.WebConfigurationManager.GetSection("FPXSettings") as System.Collections.Specialized.NameValueCollection;
+			strServicePort = fpxSetting["FPXPluginPort"].ToString();
+			strIpAddr = fpxSetting["FPXPluginIP"].ToString();
+			strFPXSellerID = fpxSetting["FPXSellerID"].ToString();
+			strSellerExId = fpxSetting["FPXSellerExId"].ToString();
+			strFPXEnv = fpxSetting["FPXEnv"].ToString();
+			string FPXMsgTypedate = (DateTime.Now.ToString("dd/MM/yy")).Replace("/", "");
+			if (FPXMsgType == "AD")// emandate
+			{
+				fpx_msgType1 = "AD";
+				fpx_sellerOrderNo1 = FPXSellerOrderNo;
+				fpx_buyerId1 = IdentificationNo + ",1";
+				fpx_buyerIban1 = FPXBuyerIban_ApplicationType + "," + FPXBuyerIban_PhoneNumber + ",10,MT," + FPXMsgTypedate + ",";
+
+				if (FPXBuyerIban_ApplicationType == "01")
+				{
+					fpx_productDesc1 = "New RSP Application";
+				}
+				else if(FPXBuyerIban_ApplicationType == "02")
+				{
+					fpx_productDesc1 = "RSP Maintenance";
+				}
+				else if (FPXBuyerIban_ApplicationType == "03")
+				{
+					fpx_productDesc1 = "RSP Termination";
+				}
+
+
+
+			}
+			else //fpX		
+			{
+				fpx_msgType1 = "AR";
+				fpx_sellerOrderNo1 = iintPortfolioOrderID.ToString() + "." + strTxnDateTime + ".FAME3." + istrGWMUserID + "." + istrRoleID;
+				fpx_buyerId1 = "";
+				fpx_buyerIban1 = "";
+				fpx_productDesc1 = "Investment in Unit Trust Fund";
+			}
+			String fpx_msgToken1 = "01";
+			String fpx_sellerExId1 = strSellerExId;
+			String fpx_sellerExOrderNo1 = iintPortfolioOrderID.ToString() + "." + strTxnDateTime + ".FAME3." + istrGWMUserID + "." + istrRoleID;
+			String fpx_sellerTxnTime1 = strTxnDateTime;
+			String fpx_sellerId1 = strFPXSellerID;
+			String fpx_sellerBankCode1 = "01";
+			String fpx_txnCurrency1 = "MYR";
+			String fpx_txnAmount1 = decTotalAmount.ToString("F");
+			String fpx_buyerEmail1 = strFPXEmail;
+			String fpx_buyerBankId1 = strFPXBankID;
+			String fpx_buyerBankBranch1 = "";
+			String fpx_buyerAccNo1 = FPXbuyerAccNo;
+			String fpx_version1 = "7.0";
+			String fpx_checkSum1 = "";
+			fpx_checkSum1 = fpx_buyerAccNo1 + "|" + fpx_buyerBankBranch1 + "|" + fpx_buyerBankId1 + "|" + fpx_buyerEmail1 + "|" + fpx_buyerIban1 + "|" + fpx_buyerId1 + "|" + fpx_buyerName1 + "|";
+			fpx_checkSum1 += fpx_makerName1 + "|" + fpx_msgToken1 + "|" + fpx_msgType1 + "|" + fpx_productDesc1 + "|" + fpx_sellerBankCode1 + "|" + fpx_sellerExId1 + "|";
+			fpx_checkSum1 += fpx_sellerExOrderNo1 + "|" + fpx_sellerId1 + "|" + fpx_sellerOrderNo1 + "|" + fpx_sellerTxnTime1 + "|" + fpx_txnAmount1 + "|" + fpx_txnCurrency1 + "|" + fpx_version1;
+			fpx_checkSum1 = fpx_checkSum1.Trim();
+			try
+			{
+				checksum = c.RSASign(fpx_checkSum1, GWM.Framework.Library.AppSettingsExtension.FPXKeyPath);
+				isOpen = true;
+			}
+			catch (Exception ex)
+			{
+				GWM.Framework.Library.Helpers.LogHelper.Instance.Error("Error during WebAPI GenerateFPXRequestMsg", ex);
+			}
+			result.ReturnValue = new
+			{
+				IsOpen = isOpen,
+				MsgToFpx = fpx_checkSum1,
+				finalMsg = fpx_checkSum1,
+				fpx_checkSum = checksum,
+				fpx_msgType = fpx_msgType1,
+				fpx_msgToken = fpx_msgToken1,
+				fpx_sellerExId = fpx_sellerExId1,
+				fpx_sellerExOrderNo = fpx_sellerExOrderNo1,
+				fpx_sellerTxnTime = fpx_sellerTxnTime1,
+				fpx_sellerOrderNo = fpx_sellerOrderNo1,
+				fpx_sellerBankCode = fpx_sellerBankCode1,
+				fpx_txnCurrency = fpx_txnCurrency1,
+				fpx_txnAmount = fpx_txnAmount1,
+				fpx_buyerEmail = fpx_buyerEmail1,
+				fpx_buyerName = fpx_buyerName1,
+				fpx_buyerBankId = fpx_buyerBankId1,
+				fpx_buyerBankBranch = fpx_buyerBankBranch1,
+				fpx_buyerAccNo = fpx_buyerAccNo1,
+				fpx_buyerId = fpx_buyerId1,
+				fpx_makerName = fpx_makerName1,
+				fpx_buyerIban = fpx_buyerIban1,
+				fpx_productDesc = fpx_productDesc1,
+				fpx_version = fpx_version1,
+				fpx_sellerId = fpx_sellerId1,
+				checkSum_String = checksum
+			};
+			var response = new HttpResponseMessage()
+			{
+				StatusCode = HttpStatusCode.OK
+			};
+			response.Content = new ObjectContent<ResultAjax>(result, new System.Net.Http.Formatting.JsonMediaTypeFormatter());
+			return response;
+		}

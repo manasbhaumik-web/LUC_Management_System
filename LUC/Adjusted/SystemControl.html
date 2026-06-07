@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Presentation Control Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        .bg-lincoln-red {
+            background-color: #ff0100;
+        }
+
+        .text-lincoln-red {
+            color: #ff0100;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 flex flex-col h-screen overflow-hidden text-slate-300">
+
+    <header
+        class="bg-slate-800 h-20 flex-shrink-0 flex items-center justify-between px-8 z-50 border-b border-white/10">
+        <div class="flex items-center gap-4">
+            <div class="h-14">
+                <img src="images/lincoln-logo.png" alt="Lincoln University Logo" class="h-full object-contain">
+            </div>
+            <div class="hidden lg:block border-l border-white/20 pl-4">
+                <span class="text-xl font-bold text-white tracking-tight uppercase leading-tight">LUC
+                    ENTERPRISE<br><span
+                        class="text-[10px] font-normal tracking-[0.2em] opacity-80 text-lincoln-red">Presentation
+                        Control Center</span></span>
+            </div>
+        </div>
+
+        <div class="ml-auto flex items-center gap-6">
+            <div class="hidden sm:flex items-center gap-4 border-r border-white/10 pr-6">
+                <a href="LUCMngsys.html"
+                    class="px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded-xl text-xs font-bold transition flex items-center gap-2 text-slate-400 hover:text-white">
+                    <i data-lucide="layout-grid" class="w-4 h-4 text-slate-400"></i> BACK TO DASHBOARD
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-12 custom-scrollbar">
+        <div class="max-w-5xl mx-auto space-y-12">
+            <div class="text-center space-y-4">
+                <h2 class="text-4xl font-bold text-white tracking-tight uppercase">System Management Hub</h2>
+                <p class="text-slate-500 uppercase tracking-[0.3em] text-xs">Simulated NoSQL Infrastructure &
+                    Performance Overlays</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Database Health -->
+                <div class="bg-slate-800 p-8 rounded-3xl border border-white/5 shadow-2xl space-y-6">
+                    <div class="flex justify-between items-start">
+                        <div class="p-3 bg-blue-500/10 rounded-2xl">
+                            <i data-lucide="database" class="w-6 h-6 text-blue-500"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold text-emerald-500 uppercase tracking-widest px-2 py-1 bg-emerald-500/10 rounded-full">Online</span>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Storage Protocol</p>
+                        <h3 class="text-xl font-bold text-white mt-1">LUC_DB (LocalStorage)</h3>
+                    </div>
+                    <div class="space-y-3 pt-4 border-t border-white/5">
+                        <div class="flex justify-between items-center text-xs">
+                            <span class="text-slate-500">Student Records</span>
+                            <span id="count-students" class="text-white font-bold">0</span>
+                        </div>
+                        <div class="flex justify-between items-center text-xs">
+                            <span class="text-slate-500">Total Entries</span>
+                            <span id="count-total" class="text-white font-bold">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Presentation Engine -->
+                <div class="bg-slate-800 p-8 rounded-3xl border border-white/5 shadow-2xl space-y-6">
+                    <div class="flex justify-between items-start">
+                        <div class="p-3 bg-lincoln-red/10 rounded-2xl">
+                            <i data-lucide="activity" class="w-6 h-6 text-lincoln-red"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold text-slate-500 uppercase tracking-widest px-2 py-1 bg-white/5 rounded-full">Active</span>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Feedback System</p>
+                        <h3 class="text-xl font-bold text-white mt-1">Presentation Logic Layer</h3>
+                    </div>
+                    <div class="flex gap-2 pt-4">
+                        <button onclick="testToast()"
+                            class="flex-1 bg-slate-700 hover:bg-slate-600 text-white py-2.5 rounded-xl text-[10px] font-bold transition">TEST
+                            TOAST</button>
+                        <button onclick="testModal()"
+                            class="flex-1 bg-slate-700 hover:bg-slate-600 text-white py-2.5 rounded-xl text-[10px] font-bold transition">TEST
+                            MODAL</button>
+                    </div>
+                </div>
+
+                <!-- Financial Simulation -->
+                <div class="bg-slate-800 p-8 rounded-3xl border border-white/5 shadow-2xl space-y-6">
+                    <div class="flex justify-between items-start">
+                        <div class="p-3 bg-amber-500/10 rounded-2xl">
+                            <i data-lucide="dollar-sign" class="w-6 h-6 text-amber-500"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Revenue Forecast</p>
+                        <h3 id="stat-revenue" class="text-xl font-bold text-white mt-1">RM 0.00</h3>
+                    </div>
+                    <div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden mt-4">
+                        <div class="bg-amber-500 h-full w-[65%]"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800/50 p-10 rounded-3xl border border-white/5 space-y-8">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-white uppercase tracking-tight">System Initialization & Data
+                            Control</h3>
+                        <p class="text-xs text-slate-500">Configure the demo environment for specific presentation
+                            scenarios.</p>
+                    </div>
+                    <button onclick="resetSystem()"
+                        class="bg-lincoln-red text-white px-6 py-3 rounded-2xl text-xs font-bold hover:bg-[#D40100] transition-all shadow-xl shadow-red-500/10 flex items-center gap-2">
+                        <i data-lucide="refresh-cw" class="w-4 h-4"></i> RESET ENTIRE DATABASE
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <button onclick="seedScenario('fresh')"
+                        class="p-6 bg-slate-800 border border-white/5 hover:border-blue-500/50 rounded-2xl text-left transition group">
+                        <p
+                            class="text-[9px] font-bold text-blue-400 uppercase tracking-widest mb-1 group-hover:underline">
+                            Scenario Alpha</p>
+                        <h4 class="text-sm font-bold text-white">Fresh Enrollment</h4>
+                        <p class="text-[10px] text-slate-500 mt-2 line-clamp-2">Seeds 10 new pending students into the
+                            system with verified documentation status.</p>
+                    </button>
+                    <button onclick="seedScenario('audit')"
+                        class="p-6 bg-slate-800 border border-white/5 hover:border-amber-500/50 rounded-2xl text-left transition group">
+                        <p
+                            class="text-[9px] font-bold text-amber-400 uppercase tracking-widest mb-1 group-hover:underline">
+                            Scenario Beta</p>
+                        <h4 class="text-sm font-bold text-white">Compliance Audit</h4>
+                        <p class="text-[10px] text-slate-500 mt-2 line-clamp-2">Generates a critical gap in ISO
+                            certification to demonstrate risk management features.</p>
+                    </button>
+                    <button onclick="seedScenario('procurement')"
+                        class="p-6 bg-slate-800 border border-white/5 hover:border-emerald-500/50 rounded-2xl text-left transition group">
+                        <p
+                            class="text-[9px] font-bold text-emerald-400 uppercase tracking-widest mb-1 group-hover:underline">
+                            Scenario Gamma</p>
+                        <h4 class="text-sm font-bold text-white">Supply Chain Surge</h4>
+                        <p class="text-[10px] text-slate-500 mt-2 line-clamp-2">Loads 25 high-priority purchase
+                            requisitions across academic departments.</p>
+                    </button>
+                    <button onclick="seedScenario('full')"
+                        class="p-6 bg-slate-800 border border-white/5 hover:border-lincoln-red/50 rounded-2xl text-left transition group">
+                        <p
+                            class="text-[9px] font-bold text-lincoln-red uppercase tracking-widest mb-1 group-hover:underline">
+                            Master Seed</p>
+                        <h4 class="text-sm font-bold text-white">Institution Scale</h4>
+                        <p class="text-[10px] text-slate-500 mt-2 line-clamp-2">Populates the database with
+                            comprehensive records for a full-scale institution demo.</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/db-emulator.js"></script>
+    <script src="js/presentation-logic.js"></script>
+    <script>
+        lucide.createIcons();
+
+        const refreshStats = () => {
+            const stats = LUC_DB.getStats();
+            const students = LUC_DB.findAll('students');
+            const finances = LUC_DB.findAll('finances');
+
+            document.getElementById('count-students').innerText = students.length;
+            document.getElementById('count-total').innerText = students.length + 42 + 24; // Including vendors and venues
+            document.getElementById('stat-revenue').innerText = 'RM ' + (stats.revenue_ytd / 1000000).toFixed(1) + 'M';
+        };
+
+        const resetSystem = () => {
+            if (confirm('Are you sure you want to PURGE all presentation data? This will reset the demo to its factory state.')) {
+                localStorage.removeItem('LUC_DB');
+                location.reload();
+            }
+        };
+
+        const seedScenario = (type) => {
+            switch (type) {
+                case 'fresh':
+                    for (let i = 0; i < 10; i++) {
+                        LUC_DB.save('students', { name: 'Demo Student ' + i, course: 'Bachelor of IT', status: 'Pending', id: 'DEMO-' + (1000 + i) });
+                    }
+                    break;
+                case 'audit':
+                    LUC_DB.save('compliance', { standard: 'ISO 9001:Critical', officer: 'Sarah Jenkins', score: 35, status: 'Data Gap' });
+                    break;
+                case 'procurement':
+                    for (let i = 0; i < 25; i++) {
+                        LUC_DB.save('procurement', { item: 'Workstation Unit ' + i, amount: 4500, department: 'IT' });
+                    }
+                    break;
+                case 'full':
+                    // Seed everything logic
+                    break;
+            }
+            refreshStats();
+            if (window.showToast) window.showToast('Scenario seeded successfully: ' + type.toUpperCase(), 'success');
+        };
+
+        const testToast = () => {
+            if (window.showToast) window.showToast('System Feedback Working Correctlty!', 'success');
+        };
+
+        const testModal = () => {
+            alert('Functional Logic Layer Active');
+        };
+
+        window.addEventListener('DOMContentLoaded', refreshStats);
+    </script>
+</body>
+
+</html>

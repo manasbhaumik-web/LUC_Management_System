@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUC Enterprise | Finance & Ledger Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto Condensed', sans-serif; }
+        .bg-lincoln-red { background-color: #ff0100; }
+        .text-lincoln-red { color: #ff0100; }
+        .hover-lincoln-red:hover { background-color: #A31F24; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] flex flex-col h-screen overflow-hidden text-[#334155]">
+
+    <header class="bg-lincoln-red text-white h-20 flex-shrink-0 flex items-center justify-between px-8 z-50">
+        <div class="flex items-center gap-4">
+             <div class="h-14">
+                    <img src="images/lincoln-logo.png" alt="LUC Logo" class="h-full object-contain bg-white/10 rounded">
+             </div>
+            <div>
+                <h1 class="text-xl font-bold uppercase tracking-tight leading-none">LUC ENTERPRISE</h1>
+                <p class="text-[10px] font-normal uppercase tracking-[0.2em] opacity-80 mt-1">Finance & Ledger Control</p>
+            </div>
+        </div>
+		<div class="flex items-center gap-6">
+				<div class="hidden md:flex items-center gap-3 bg-white/50 px-4 py-2 rounded-xl border border-white/40 w-80 focus-within:bg-white/60 transition-all">
+                    <i data-lucide="search" class="w-4 h-4 text-white/70"></i>
+                    <input type="text" placeholder="Search invoices, grants, or vendors..." class="bg-transparent border-none outline-none text-sm w-full text-white placeholder:text-white/50 focus:ring-0">
+                </div>
+                
+                <div class="flex items-center gap-2 border-l pl-6 border-white/20">
+                    <div class="flex items-center gap-3 cursor-pointer group">
+                        <div class="text-right hidden sm:block">
+                             <p class="text-xs font-bold">Finance Dept.</p>
+                             <p class="text-[9px] opacity-70 uppercase tracking-widest mt-1">Chief Bursar</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center text-white text-xs font-bold border border-white/30">FIN</div>
+                    </div>
+                </div>
+            </div>
+    </header>
+
+<nav class="bg-white border-b border-gray-200 h-14 flex-shrink-0 flex items-center px-8 shadow-sm relative">
+    <div class="flex items-center gap-1 h-full">
+
+        <div class="relative group h-full">
+            <button class="flex items-center gap-2 px-5 h-full border-b-2 border-lincoln-red text-lincoln-red font-bold text-[13px] uppercase tracking-tight bg-red-50/50 transition-all">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i> Student Accounts
+                <i data-lucide="chevron-down" class="w-3 h-3 opacity-40"></i>
+            </button>
+            <div class="absolute left-0 top-full w-[850px] bg-white border border-gray-200 shadow-2xl rounded-b-2xl flex overflow-hidden z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                <aside class="w-72 bg-slate-50 border-r border-slate-100 p-8">
+                    <div class="w-12 h-12 bg-lincoln-red rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg shadow-red-200"><i data-lucide="banknote"></i></div>
+                    <h3 class="text-base font-bold text-slate-900">Bursary Hub</h3>
+                    <p class="text-[11px] text-slate-500 mt-2 leading-relaxed">Manage student inflows, local sponsorship claims, and financial aid distributions.</p>
+                </aside>
+                <div class="flex-1 p-8 grid grid-cols-2 gap-4">
+                    <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-lincoln-red transition-colors"><i data-lucide="file-text" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">Tuition Billing</p><p class="text-[10px] text-slate-500 mt-1">Automated fee generation & intake-based invoicing.</p></div>
+                    </a>
+                    <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-lincoln-red transition-colors"><i data-lucide="landmark" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">Sponsorship Claims</p><p class="text-[10px] text-slate-500 mt-1">Track PTPTN, MARA, JPA, and State Foundations.</p></div>
+                    </a>
+                    <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-lincoln-red transition-colors"><i data-lucide="wallet" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">EPF & Zakat</p><p class="text-[10px] text-slate-500 mt-1">KWSP withdrawals and Zakat assistance processing.</p></div>
+                    </a>
+                    <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-lincoln-red transition-colors"><i data-lucide="history" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">Refund Processing</p><p class="text-[10px] text-slate-500 mt-1">Manage security deposits and credit withdrawals.</p></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative group h-full">
+            <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight hover:bg-slate-50 transition">
+                <i data-lucide="microscope" class="w-4 h-4"></i> Research & Grants
+                <i data-lucide="chevron-down" class="w-3 h-3 opacity-40"></i>
+            </button>
+            <div class="absolute left-0 top-full w-[800px] bg-white border border-gray-200 shadow-2xl rounded-b-2xl flex overflow-hidden z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                <aside class="w-64 bg-slate-900 text-white p-8">
+                    <div class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-white mb-6 border border-white/20"><i data-lucide="flask-conical"></i></div>
+                    <h3 class="text-base font-bold">Grant Management</h3>
+                    <p class="text-[11px] text-slate-400 mt-2 leading-relaxed">Manage MOHE, industry, and internal research funds.</p>
+                </aside>
+                <div class="flex-1 p-8 grid grid-cols-2 gap-4">
+                    <a href="#" class="group/link p-4 rounded-xl hover:bg-slate-50 transition-all flex items-start gap-4 border border-transparent hover:border-slate-200">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-indigo-600 transition-colors"><i data-lucide="clipboard-check" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">MOHE Grants</p><p class="text-[10px] text-slate-500 mt-1">Utilisation of FRGS, PRGS, and ERGS funds.</p></div>
+                    </a>
+                    <a href="#" class="group/link p-4 rounded-xl hover:bg-slate-50 transition-all flex items-start gap-4 border border-transparent hover:border-slate-200">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-indigo-600 transition-colors"><i data-lucide="users" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">RA Payroll</p><p class="text-[10px] text-slate-500 mt-1">Salary disbursements for Research Assistants.</p></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative group h-full">
+            <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight hover:bg-slate-50 transition">
+                <i data-lucide="shopping-cart" class="w-4 h-4"></i> Procurement
+                <i data-lucide="chevron-down" class="w-3 h-3 opacity-40"></i>
+            </button>
+            <div class="absolute left-0 top-full w-[800px] bg-white border border-gray-200 shadow-2xl rounded-b-2xl flex overflow-hidden z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                <aside class="w-64 bg-emerald-50 border-r border-emerald-100 p-8">
+                    <div class="w-12 h-12 bg-emerald-600 rounded-2xl flex items-center justify-center text-white mb-6"><i data-lucide="package"></i></div>
+                    <h3 class="text-base font-bold text-emerald-900">Supply Chain</h3>
+                    <p class="text-[11px] text-emerald-700 mt-2">Vendor management and institutional spending.</p>
+                </aside>
+                <div class="flex-1 p-8 grid grid-cols-2 gap-4">
+                    <a href="#" class="group/link p-4 rounded-xl hover:bg-emerald-50/50 flex items-start gap-4 border border-transparent hover:border-emerald-200 transition-all">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-emerald-600 transition-colors"><i data-lucide="truck" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">Vendor Registry</p><p class="text-[10px] text-slate-500 mt-1">LHDN-verified & MOF registered vendors.</p></div>
+                    </a>
+                    <a href="#" class="group/link p-4 rounded-xl hover:bg-emerald-50/50 flex items-start gap-4 border border-transparent hover:border-emerald-200 transition-all">
+                        <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-emerald-600 transition-colors"><i data-lucide="cpu" class="w-5 h-5"></i></div>
+                        <div><p class="font-bold text-slate-800 text-sm tracking-tight">Asset Management</p><p class="text-[10px] text-slate-500 mt-1">Tracking and depreciation of equipment.</p></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative group h-full">
+    <button class="flex items-center gap-2 px-5 h-full border-b-2 border-transparent text-slate-500 font-bold text-[13px] uppercase tracking-tight hover:bg-slate-50 transition">
+        <i data-lucide="shield-check" class="w-4 h-4"></i> Compliance & Treasury
+        <i data-lucide="chevron-down" class="w-3 h-3 opacity-40"></i>
+    </button>
+    
+    <div class="absolute right-0 top-full w-[800px] bg-white border border-gray-200 shadow-2xl rounded-b-2xl flex overflow-hidden z-[100] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+        
+        <aside class="w-64 bg-slate-900 p-8 text-white flex-shrink-0">
+            <div class="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mb-6 shadow-lg">
+                <i data-lucide="building-2"></i>
+            </div>
+            <h3 class="text-base font-bold">Governance & Cash</h3>
+            <p class="text-[10px] text-slate-400 mt-2 leading-relaxed">
+                Oversee statutory obligations and LHDN compliance.
+            </p>
+        </aside>
+
+        <div class="flex-1 p-8 grid grid-cols-2 gap-4 bg-white">
+            <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-blue-600 transition-colors">
+                    <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-slate-800 text-sm tracking-tight">LHDN e-Invoicing</p>
+                    <p class="text-[10px] text-slate-500 mt-1">Real-time MyInvois validation.</p>
+                </div>
+            </a>
+
+            <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-blue-600 transition-colors">
+                    <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-slate-800 text-sm tracking-tight">FPX Reconciliation</p>
+                    <p class="text-[10px] text-slate-500 mt-1">Automated matching of online receipts to ledgers.</p>
+                </div>
+            </a>
+
+            <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-blue-600 transition-colors">
+                    <i data-lucide="users-2" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-slate-800 text-sm tracking-tight">Statutory Deductions</p>
+                    <p class="text-[10px] text-slate-500 mt-1">Manage EPF (KWSP), SOCSO, and EIS contributions.</p>
+                </div>
+            </a>
+
+            <a href="#" class="group/link p-4 rounded-xl border border-transparent hover:border-slate-200 hover:bg-slate-50 transition-all flex items-start gap-4">
+                <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 group-hover/link:text-blue-600 transition-colors">
+                    <i data-lucide="pie-chart" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-slate-800 text-sm tracking-tight">Budget Allocation</p>
+                    <p class="text-[10px] text-slate-500 mt-1">Quarterly distribution & petty cash management.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+    </div>
+</nav>
+
+<main class="flex-1 overflow-y-auto p-10 custom-scrollbar">
+    <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex justify-between items-end">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800">Financial Summary</h2>
+                <p class="text-sm text-gray-400 uppercase tracking-widest mt-1">Fiscal Year 2026 / Q1 Performance</p>
+            </div>
+            <div class="flex gap-3">
+                <button class="bg-white border border-gray-200 px-4 py-2 rounded-xl text-xs font-bold text-slate-600 flex items-center gap-2 hover:bg-gray-50 transition">
+                    <i data-lucide="file-down" class="w-4 h-4"></i> Download Report
+                </button>
+                <button class="bg-lincoln-red text-white px-5 py-2 rounded-xl text-xs font-bold shadow-lg shadow-red-100 hover:bg-red-700 transition">
+                    <i data-lucide="plus" class="w-3 h-3 inline mr-1"></i> Record New Transaction
+                </button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm border-l-4 border-l-emerald-500">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Total Revenue (MTD)</p>
+                <h3 class="text-3xl font-bold text-slate-800">RM 4,280,000</h3>
+                <p class="text-[10px] text-emerald-500 font-bold mt-2 uppercase flex items-center gap-1">
+                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i> +12% vs last month
+                </p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm border-l-4 border-l-red-500">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Operating Expenses</p>
+                <h3 class="text-3xl font-bold text-slate-800">RM 2,150,400</h3>
+                <p class="text-[10px] text-red-500 font-bold mt-2 uppercase flex items-center gap-1">
+                    <i data-lucide="alert-circle" class="w-3 h-3"></i> 4.5% Over Budget
+                </p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Grant Utilization (MOHE)</p>
+                <h3 class="text-3xl font-bold text-slate-800">68.2%</h3>
+                <div class="w-full bg-gray-100 h-1.5 rounded-full mt-3">
+                    <div class="bg-blue-600 h-1.5 rounded-full" style="width: 68%"></div>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">PTPTN / Sponsor Arrears</p>
+                <h3 class="text-3xl font-bold text-amber-600">RM 842,000</h3>
+                <p class="text-[10px] text-gray-400 font-bold mt-2 uppercase tracking-tighter">Under Claim Process</p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+            <div class="px-8 py-5 border-b border-gray-100 bg-gray-50/50 flex justify-between items-center">
+                <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider">Recent Financial Transactions</h3>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-blue-50 text-blue-600 px-3 py-1 rounded-full font-bold uppercase border border-blue-100 flex items-center gap-1">
+                        <i data-lucide="check-circle" class="w-3 h-3"></i> LHDN e-Invoicing Active
+                    </span>
+                </div>
+            </div>
+            <table class="w-full text-left">
+                <thead class="bg-white text-gray-400 text-[10px] uppercase font-bold tracking-widest border-b border-gray-100">
+                    <tr>
+                        <th class="px-8 py-5">Date / Ref No.</th>
+                        <th class="px-8 py-5">Description</th>
+                        <th class="px-8 py-5">Category</th>
+                        <th class="px-8 py-5 text-right">Amount (RM)</th>
+                        <th class="px-8 py-5">e-Invoice Status</th>
+                        <th class="px-8 py-5 text-right">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-50 text-sm">
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="px-8 py-4">
+                            <p class="font-bold text-slate-800 uppercase text-xs">Jan 22, 2026</p>
+                            <p class="text-[10px] text-gray-400 tracking-tighter">LUC/INV/2026/001</p>
+                        </td>
+                        <td class="px-8 py-4">
+                            <p class="font-bold text-slate-700">Tuition Fees (Ahmad Izwan)</p>
+                            <p class="text-[10px] text-gray-400 uppercase">Student: Bachelor of Medicine</p>
+                        </td>
+                        <td class="px-8 py-4">
+                            <span class="px-2 py-1 bg-blue-100 text-blue-600 text-[10px] font-bold rounded uppercase">Fee Revenue</span>
+                        </td>
+                        <td class="px-8 py-4 text-right font-bold text-emerald-600">+12,400.00</td>
+                        <td class="px-8 py-4">
+                            <span class="px-3 py-1 bg-emerald-50 text-emerald-600 text-[10px] font-bold rounded-full uppercase border border-emerald-100">Validated</span>
+                        </td>
+                        <td class="px-8 py-4 text-right">
+                            <button class="text-gray-400 hover:text-lincoln-red"><i data-lucide="printer" class="w-4 h-4"></i></button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="px-8 py-4">
+                            <p class="font-bold text-slate-800 uppercase text-xs">Jan 20, 2026</p>
+                            <p class="text-[10px] text-gray-400 tracking-tighter">GRT-FRGS/MOHE/2025</p>
+                        </td>
+                        <td class="px-8 py-4">
+                            <p class="font-bold text-slate-700">FRGS Grant: AI in Healthcare</p>
+                            <p class="text-[10px] text-gray-400 uppercase">Source: MOHE (Ministry of Higher Education)</p>
+                        </td>
+                        <td class="px-8 py-4">
+                            <span class="px-2 py-1 bg-purple-100 text-purple-600 text-[10px] font-bold rounded uppercase">External Grant</span>
+                        </td>
+                        <td class="px-8 py-4 text-right font-bold text-emerald-600">+250,000.00</td>
+                        <td class="px-8 py-4">
+                            <span class="px-3 py-1 bg-amber-50 text-amber-600 text-[10px] font-bold rounded-full uppercase border border-amber-100">Pending Approval</span>
+                        </td>
+                        <td class="px-8 py-4 text-right">
+                            <button class="text-gray-400 hover:text-lincoln-red"><i data-lucide="eye" class="w-4 h-4"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="px-8 py-4 bg-gray-50/50 border-t border-gray-100 text-center">
+                <button class="text-xs font-bold text-lincoln-red uppercase tracking-widest hover:underline">View All Transactions</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
